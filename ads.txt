@@ -1,0 +1,4 @@
+# MyWorkKits ads.txt
+# Google AdSense publisher ID pending — replace this placeholder after AdSense approval.
+# Format once approved (remove the leading # and insert the real publisher ID):
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
