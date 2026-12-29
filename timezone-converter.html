@@ -20,69 +20,394 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the time difference between Dubai and India?", "acceptedAnswer": {"@type": "Answer", "text": "India is 1 hour 30 minutes ahead of Dubai, all year round."}}, {"@type": "Question", "name": "Does it handle daylight saving?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Conversion uses the IANA database for the specific date, so DST is applied correctly."}}, {"@type": "Question", "name": "Which cities are included?", "acceptedAnswer": {"@type": "Answer", "text": "Major business and expat hubs including Dubai, Mumbai, Karachi, Manila, London, New York, Singapore and Sydney."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+<style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0c0c0e;--ink2:#1e1e24;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;
+  --w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;
+  --acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;
+  --green:#059669;--gl:#d1fae5;
+  --amber:#d97706;--al:#fef3c7;
+  --red:#dc2626;--rl:#fee2e2;
+  --purple:#7c3aed;--pl:#ede9fe;
+  --teal:#0d9488;--tl:#ccfbf1;
+  --bdr:rgba(12,12,14,0.08);
+  --ff:'Bricolage Grotesque',sans-serif;
+  --fb:'Instrument Sans',sans-serif;
+}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
 body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
-nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(12px)}
 .logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
 .lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
-.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.nright{display:flex;align-items:center;gap:8px}
+.loc-pill{display:flex;align-items:center;gap:5px;background:var(--surf);border:1px solid var(--bdr);border-radius:99px;padding:4px 12px;font-size:12px;color:var(--ink3);cursor:pointer;transition:border-color .15s;font-family:var(--fb);border:none}
+.loc-pill:hover{border-color:var(--ink5)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500;white-space:nowrap}
+.nav-all:hover{text-decoration:underline}
+.curr-modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:200;align-items:center;justify-content:center;padding:16px}
+.curr-modal.open{display:flex}
+.curr-box{background:var(--w);border-radius:16px;padding:24px;width:100%;max-width:380px}
+.curr-box h3{font-family:var(--ff);font-size:17px;font-weight:700;margin-bottom:14px}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+.copt{border:1.5px solid var(--bdr);border-radius:9px;padding:9px 6px;cursor:pointer;text-align:center;font-family:var(--fb);background:var(--w);transition:all .15s;display:flex;flex-direction:column;align-items:center;gap:2px}
+.copt:hover,.copt.sel{border-color:var(--acc);background:var(--acc-l)}
+.cclose{width:100%;padding:10px;border:1.5px solid var(--bdr);border-radius:8px;background:none;font-size:14px;cursor:pointer;font-family:var(--fb)}
 .page{max-width:780px;margin:0 auto;padding:0 5% 100px}
-.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
-.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
-h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0;display:flex;gap:5px;flex-wrap:wrap}
+.bc a{color:var(--acc);text-decoration:none}.bc a:hover{text-decoration:underline}
+.bc span{color:var(--ink5)}
+.ptag{display:inline-flex;align-items:center;gap:5px;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin-bottom:12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;color:var(--ink);margin-bottom:10px}
 .intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
-.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}
+.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
 .calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
-.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
-label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
-input{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
-input:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
-.hint{font-size:12px;color:var(--ink4);margin-top:4px}
-.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
-.result.show{display:block}
-.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
-.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
-.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
-.warn{color:#b45309;font-weight:600}
-h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
-h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
-p{color:var(--ink3);margin-bottom:12px}
-table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
-table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
-.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
-.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
-.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
-.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
-.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
-.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
-.note{font-size:12px;color:var(--ink4);margin-top:24px}
+.calc-box h2{font-family:var(--ff);font-size:19px;font-weight:700;margin-bottom:18px;color:var(--ink)}
+.fr{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+.fr label{font-size:13px;color:var(--ink3);font-weight:500;min-width:150px;flex-shrink:0}
+input[type=number],input[type=text],input[type=time],input[type=date],select,textarea{flex:1;border:1.5px solid var(--bdr);border-radius:8px;padding:9px 11px;font-size:14px;font-family:var(--fb);color:var(--ink);background:var(--surf);outline:none;transition:border-color .15s;min-width:0}
+input:focus,select:focus,textarea:focus{border-color:var(--acc);background:var(--w)}
+select{cursor:pointer}textarea{resize:vertical;min-height:90px}
+.rbox{background:var(--surf);border:1px solid var(--bdr);border-radius:10px;padding:13px 17px;margin-top:4px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-height:50px}
+.rbox strong{font-size:22px;font-weight:800;font-family:var(--ff);color:var(--ink)}
+.rbox .u{font-size:12px;color:var(--ink4)}
+.mrow{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.mb{flex:1;min-width:80px;padding:7px 8px;border-radius:8px;border:1.5px solid var(--bdr);background:var(--surf);color:var(--ink3);font-size:12px;font-weight:500;cursor:pointer;font-family:var(--fb);transition:all .15s;text-align:center}
+.mb:hover{border-color:var(--acc-d);color:var(--acc-d)}
+.mb.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+input[type=range]{-webkit-appearance:none;height:4px;background:var(--bdr);border-radius:99px;outline:none;flex:1;border:none;padding:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;background:var(--acc);border-radius:50%;cursor:pointer;border:2px solid #fff}
+h2.s{font-family:var(--ff);font-size:22px;font-weight:700;color:var(--ink);margin:30px 0 10px;line-height:1.2}
+h3.s{font-family:var(--ff);font-size:17px;font-weight:700;color:var(--ink);margin:20px 0 7px}
+p.b{font-size:15px;color:var(--ink3);line-height:1.75;margin-bottom:12px}
+ul.b{padding-left:18px;margin-bottom:12px}
+ul.b li{font-size:15px;color:var(--ink3);line-height:1.75;margin-bottom:5px}
+.ibox{background:var(--acc-l);border-left:3px solid var(--acc-d);border-radius:0 10px 10px 0;padding:13px 17px;margin:16px 0}
+.ibox p{font-size:14px;color:var(--acc-d);margin:0;line-height:1.65}
+.rtbl{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}
+.rtbl th{background:var(--surf2);padding:8px 12px;text-align:left;font-weight:600;color:var(--ink2);font-size:12px;text-transform:uppercase;letter-spacing:.04em;border-bottom:1px solid var(--bdr)}
+.rtbl td{padding:9px 12px;border-bottom:1px solid var(--bdr);color:var(--ink3)}
+.rtbl tr:last-child td{border:none}
+.rtbl td strong{color:var(--ink);font-weight:500}
+.faq-sec{margin:28px 0}
+.faq-item{border-bottom:1px solid var(--bdr)}
+.faq-q{width:100%;background:none;border:none;text-align:left;padding:14px 0;font-size:15px;font-weight:500;color:var(--ink);cursor:pointer;font-family:var(--fb);display:flex;justify-content:space-between;align-items:center;gap:12px;transition:color .15s}
+.faq-q:hover{color:var(--acc)}
+.faq-q i{font-size:17px;transition:transform .22s;color:var(--ink4);flex-shrink:0}
+.faq-q.open i{transform:rotate(45deg);color:var(--acc)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .2s}
+.faq-a.open{max-height:400px;padding-bottom:12px}
+.faq-a p{font-size:14px;color:var(--ink3);line-height:1.75}
+.related{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:9px;margin:14px 0}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:10px;padding:11px 13px;text-decoration:none;color:inherit;transition:border-color .15s,background .15s;display:block}
+.rc:hover{border-color:var(--acc-d);background:var(--acc-l)}
+.rc .rt{font-size:13px;font-weight:600;color:var(--ink);font-family:var(--ff);margin-bottom:2px}
+.rc .rd{font-size:11px;color:var(--ink4)}
+.ad1{background:var(--surf);border:1px solid var(--bdr);border-radius:12px;padding:11px 18px;margin:20px 0;display:flex;align-items:center;gap:14px;min-height:56px}
+.ad2{background:var(--acc-l);border:1px solid rgba(37,99,255,.15);border-radius:12px;padding:11px 18px;margin:20px 0;display:flex;align-items:center;gap:14px;min-height:56px}
 
-select,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
-textarea{min-height:110px;resize:vertical}
-.btn{background:var(--acc);color:#fff;border:0;border-radius:9px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;margin-top:14px}
-.btn:hover{background:var(--acc-d)}
-.big{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+
+.sticky-ad{position:fixed;bottom:0;left:0;right:0;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--bdr);padding:8px 5%;display:flex;align-items:center;gap:12px;z-index:50;flex-wrap:wrap}
+.sticky-ad p{font-size:12px;color:var(--ink3);margin:0;flex:1}
+.sticky-ad a{font-size:12px;color:var(--acc);font-weight:500;text-decoration:none;white-space:nowrap}
+.adism{background:none;border:none;color:var(--ink5);cursor:pointer;font-size:20px;line-height:1;flex-shrink:0}
+footer{background:var(--ink2);color:rgba(255,255,255,.5);font-size:13px;padding:40px 5% 28px}
+.ftop{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:32px}
+.fbrand .logo{color:#fff;margin-bottom:10px;display:inline-flex}
+.fbrand p{font-size:13px;max-width:200px;line-height:1.7}
+.fcol h4{font-family:var(--ff);font-size:12px;font-weight:700;color:#fff;margin-bottom:12px;letter-spacing:.06em;text-transform:uppercase}
+.fcol a{display:block;color:rgba(255,255,255,.45);text-decoration:none;margin-bottom:8px;font-size:13px;transition:color .15s}
+.fcol a:hover{color:#fff}
+.fbot{border-top:1px solid rgba(255,255,255,.08);padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px}
+.phero{padding:24px 0 20px}
+@media(max-width:600px){.fr{flex-direction:column;align-items:flex-start}.fr label{min-width:auto}.ftop{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}.sticky-ad{display:none}}
+.adsbygoogle:not([data-ad-status]){min-height:0!important;height:0!important;overflow:hidden;display:none!important}.adsbygoogle[data-ad-status="filled"]{display:block!important}
+.ad1,.ad2{min-height:0;padding:0}
+.ad1:empty,.ad2:empty{display:none}
+</style>
+<style id="wk-dark-theme">
+/* ═══ MyWorkKits universal dark glassmorphism theme ═══ */
+:root{--bg:#0d0d18;--txt:#f0f0f8;--txt2:#a8a8c0;--txt3:#6e6e8c;--glass:rgba(255,255,255,.05);--glass2:rgba(255,255,255,.08);--border:rgba(255,255,255,.1);--border2:rgba(255,255,255,.16);--indigo:#818cf8;--purple:#c084fc;--blue:#60a5fa;--teal:#2dd4bf;--green:#34d399;--amber:#fbbf24;--red:#f87171;--pink:#f472b6}
+body{background:#0d0d18!important;color:#f0f0f8!important;position:relative}
+.wk-bg{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.wk-blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.4;will-change:transform}
+.wk-blob1{width:440px;height:440px;background:radial-gradient(circle,#6366f1,transparent 70%);top:-120px;right:-80px;animation:wkf1 24s ease-in-out infinite}
+.wk-blob2{width:400px;height:400px;background:radial-gradient(circle,#a855f7,transparent 70%);bottom:-100px;left:-80px;animation:wkf2 28s ease-in-out infinite}
+@keyframes wkf1{0%,100%{transform:translate(0,0)}50%{transform:translate(-60px,50px)}}
+@keyframes wkf2{0%,100%{transform:translate(0,0)}50%{transform:translate(50px,-40px)}}
+@media(prefers-reduced-motion:reduce){.wk-blob{animation:none}}
+/* nav */
+nav{background:rgba(13,13,24,.7)!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--border)!important}
+.logo{color:#f0f0f8!important}
+.lm{background:linear-gradient(135deg,#6366f1,#a855f7)!important;box-shadow:0 0 20px rgba(129,140,248,.5);color:#fff!important}
+.back,.nav-back{color:var(--indigo)!important}
+/* page + text */
+.page{position:relative;z-index:1}
+.bc{color:var(--txt3)!important}.bc a{color:var(--indigo)!important}
+h1,h2,h3,h2.s,h3.s{color:#f0f0f8!important}
+h1 span,.grad{background:linear-gradient(120deg,#818cf8,#c084fc);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent!important;color:transparent!important}
+.intro,p.b,ul.b li{color:var(--txt2)!important}
+.ptag{background:rgba(129,140,248,.15)!important;border:1px solid rgba(129,140,248,.3)!important;color:var(--indigo)!important}
+.kp{background:var(--glass)!important;border:1px solid var(--border)!important;color:var(--txt3)!important}
+.formula{background:var(--glass2)!important;color:var(--indigo)!important}
+/* cards / boxes */
+.box,.tool-left,.tool-right,.cat-section,.bsec,.budget-header,.tips-box,.rule-card{background:var(--glass)!important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--border2)!important;border-radius:18px!important;box-shadow:0 12px 50px rgba(0,0,0,.4)}
+.cat-head,.bsec-head{background:transparent!important;border-color:var(--border)!important}
+/* inputs */
+input,select,textarea{background:rgba(255,255,255,.06)!important;border:1.5px solid var(--border)!important;color:#f0f0f8!important;border-radius:10px!important}
+input::placeholder,textarea::placeholder{color:var(--txt3)!important}
+input:focus,select:focus,textarea:focus{border-color:var(--indigo)!important;background:rgba(255,255,255,.1)!important;box-shadow:0 0 0 3px rgba(129,140,248,.12)!important}
+select option{background:#1a1a2e!important;color:#f0f0f8!important}
+label,.fr label,.field label,.bh-field label,.opt-label{color:var(--txt2)!important}
+input[type=file]{border:1.5px dashed var(--border2)!important;background:var(--glass)!important;color:var(--txt2)!important}
+/* result boxes */
+.rbox,.disp{background:rgba(0,0,0,.3)!important;border:1px solid var(--border)!important;color:#f0f0f8!important}
+.rbox strong{color:#f0f0f8!important}
+.rbox .u{color:var(--txt3)!important}
+/* buttons */
+.btn,.btn-dl,.btn-pdf{background:linear-gradient(135deg,#6366f1,#a855f7)!important;color:#fff!important;border:none!important;box-shadow:0 4px 16px rgba(129,140,248,.3)}
+.btn:hover,.btn-dl:hover,.btn-pdf:hover{filter:brightness(1.1)}
+.btn.bg{background:linear-gradient(135deg,#059669,#34d399)!important}
+.btn-copy,.btn-reset,.cpbtn,.sz,.add-row-btn,.ttab,.mb,.sw,.cclose{background:var(--glass)!important;border:1px solid var(--border)!important;color:var(--txt2)!important}
+.mb.on,.ttab.on,.sz.on{background:linear-gradient(135deg,#6366f1,#a855f7)!important;border-color:transparent!important;color:#fff!important}
+.del-btn{background:var(--glass2)!important;color:var(--txt3)!important}
+/* segmented / mode rows */
+.mrow .mb,.seg button,.type-tabs .ttab{background:var(--glass)!important;color:var(--txt2)!important}
+/* QR specific */
+.qr-box,#qrBox{background:#fff!important;border:2px solid var(--border2)!important}
+.tool-left,.tool-right{background:var(--glass)!important}
+/* budget summary cards keep their tints but darken text bg */
+.sum-card,.bd-cell,.metric,.box .metric{backdrop-filter:blur(8px)}
+/* tables */
+table,.rtbl,.income-table{color:var(--txt2)!important}
+th,.rtbl th,.income-table th{background:var(--glass2)!important;color:var(--txt2)!important;border-color:var(--border)!important}
+td,.rtbl td,.income-table td{border-color:var(--border)!important;color:var(--txt2)!important}
+.income-table tr:last-child td{color:#f0f0f8!important}
+/* FAQ */
+.faq-item{border-color:var(--border)!important}
+.faq-q{color:#f0f0f8!important}.faq-q:hover{color:var(--indigo)!important}
+.faq-q i{color:var(--txt3)!important}
+.faq-a p{color:var(--txt2)!important}
+.ibox{background:rgba(129,140,248,.1)!important;border-left-color:var(--indigo)!important}
+.ibox p{color:var(--txt2)!important}
+/* related */
+.related .rc,.rc{background:var(--glass)!important;border:1px solid var(--border)!important;color:inherit!important}
+.rc:hover{border-color:var(--indigo)!important;background:var(--glass2)!important}
+.rc .rt{color:#f0f0f8!important}.rc .rd{color:var(--txt3)!important}
+/* footer */
+footer{background:rgba(13,13,24,.6)!important;backdrop-filter:blur(12px);border-top:1px solid var(--border)!important;color:var(--txt3)!important;position:relative;z-index:1}
+.fcol h4,.fbrand .logo{color:#f0f0f8!important}
+.fcol a{color:var(--txt3)!important}.fcol a:hover{color:var(--indigo)!important}
+.fbrand p{color:var(--txt3)!important}
+.fbot{border-top-color:var(--border)!important;color:var(--txt3)!important}
+/* misc text catch-all for muted greys */
+.tdesc,.qr-meta,.priv,.pglist{color:var(--txt3)!important}
+.slabel{color:var(--txt3)!important}
+.slabel::after{background:var(--border)!important}
+</style>
+<style id="wk-dark-fix">
+/* Remap legacy light-theme variables so every element that uses them turns dark */
+:root{
+  --ink:#f0f0f8!important;--ink2:#f0f0f8!important;--ink3:#c4c4d6!important;--ink4:#9a9ab0!important;--ink5:#6e6e8c!important;
+  --w:#16162a!important;--surf:#16162a!important;--surf2:#1e1e38!important;--paper:#16162a!important;--card:#16162a!important;
+  --bdr:rgba(255,255,255,.1)!important;
+  --acc:#818cf8!important;
+}
+/* Force any near-white card/panel/result background to dark glass */
+.box,.card,.panel,.tool-card,.tool-left,.tool-right,.calc-card,.result-card,.bsec,.section-card,.budget-header,.tips-box{
+  background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.14)!important;
+}
+/* Result boxes (rbox/disp/result) were rgba(255,255,255,.9x) — force dark */
+.rbox,.disp,.result,.res-box,#result,[id$="res"],[id$="Res"],[id$="result"]{
+  background:rgba(0,0,0,.28)!important;border:1px solid rgba(255,255,255,.12)!important;color:#f0f0f8!important;
+}
+/* Any inline near-white backgrounds */
+[style*="background:#fff"],[style*="background: #fff"],[style*="background:#ffffff"],[style*="background:white"],
+[style*="rgba(255,255,255,.9"],[style*="rgba(255, 255, 255, 0.9"],[style*="rgba(255,255,255,.96"],[style*="rgba(255,255,255,.95"]{
+  background:rgba(255,255,255,.05)!important;
+}
+/* Text: anything using the old dark ink vars or inline dark greys becomes light */
+h1,h2,h3,h4,h5,p,span,label,div,td,th,li,a,strong,small,.intro,.tdesc,.tc-name,.tc-desc{color:inherit}
+body,.box,.card,.panel{color:#e8e8f4!important}
+[style*="color:var(--ink4)"],[style*="color:var(--ink3)"],[style*="color:var(--ink5)"],[style*="color:#888"],[style*="color:#666"],[style*="color:#444"],[style*="color:#999"]{color:#9a9ab0!important}
+[style*="color:var(--ink)"],[style*="color:var(--ink2)"],[style*="color:#0c0c0e"],[style*="color:#111"],[style*="color:#222"],[style*="color:#000"]{color:#f0f0f8!important}
+.rbox strong,.disp strong{color:#f0f0f8!important}
+/* Tinted result chips (green/red/amber backgrounds) — keep colored bg but ensure dark-readable via brightening text handled inline; soften very light tints */
+[style*="background:var(--gl)"],[style*="background:var(--rl)"],[style*="background:var(--al)"],[style*="background:var(--pl)"],[style*="background:var(--tl)"]{filter:saturate(1.4) brightness(.5)}
+/* keep inputs readable */
+input,select,textarea{color:#f0f0f8!important;background:rgba(255,255,255,.06)!important}
+input::placeholder,textarea::placeholder{color:#8a8aa0!important}
+select option{background:#16162a!important;color:#f0f0f8!important}
+</style>
+<style id="wk-dark-refine">
+/* QR code must stay on a white background to remain scannable */
+#qrBox,.qr-box,#qrCanvas{background:#ffffff!important;filter:none!important}
+#qrBox *,.qr-box *{filter:none!important}
+/* Replace muddy filter approach: give tinted summary cards proper dark-glass tints with readable colored text */
+.sum-card,[style*="background:var(--gl)"],[style*="background:#d1fae5"]{background:rgba(52,211,153,.14)!important;filter:none!important}
+[style*="background:var(--rl)"],[style*="background:#fee2e2"]{background:rgba(248,113,113,.14)!important;filter:none!important}
+[style*="background:var(--al)"],[style*="background:#fef3c7"]{background:rgba(251,191,36,.14)!important;filter:none!important}
+[style*="background:var(--pl)"],[style*="background:#ede9fe"]{background:rgba(192,132,252,.14)!important;filter:none!important}
+[style*="background:var(--tl)"],[style*="background:#ccfbf1"]{background:rgba(45,212,191,.14)!important;filter:none!important}
+[style*="background:var(--accl)"],[style*="background:#dbeafe"]{background:rgba(129,140,248,.14)!important;filter:none!important}
+/* keep the bold colored numbers in those cards readable (they use --green/--red/--amber/--accd which are dark) */
+[style*="color:var(--green)"]{color:#34d399!important}
+[style*="color:var(--red)"]{color:#f87171!important}
+[style*="color:var(--amber)"]{color:#fbbf24!important}
+[style*="color:var(--accd)"],[style*="color:var(--acc)"]{color:#818cf8!important}
+[style*="color:var(--purple)"]{color:#c084fc!important}
+[style*="color:var(--teal)"]{color:#2dd4bf!important}
+</style>
+<style id="wk-related-center">
+.related{width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;justify-content:start!important}
+.related .rc{text-align:center!important}
+</style>
+<style id="wk-translate-css">
+.wk-lang{position:relative;display:inline-flex;align-items:center}
+.wk-lang select{appearance:none;-webkit-appearance:none;background:var(--glass,rgba(255,255,255,.06));border:1px solid var(--border,rgba(255,255,255,.14));border-radius:99px;padding:6px 28px 6px 13px;font-size:12px;color:var(--txt2,#a8a8c0);font-family:var(--fb,sans-serif);cursor:pointer;outline:none;transition:all .15s}
+.wk-lang select:hover{border-color:var(--border2,rgba(255,255,255,.25));color:var(--txt,#f0f0f8)}
+.wk-lang::after{content:'▾';position:absolute;right:11px;top:50%;transform:translateY(-50%);font-size:10px;color:var(--txt3,#6e6e8c);pointer-events:none}
+.wk-lang select option{background:#16162a;color:#f0f0f8}
+/* hide Google's injected UI chrome */
+.goog-te-banner-frame,.skiptranslate{display:none!important}
+body{top:0!important}
+#google_translate_element{display:none}
+.goog-tooltip,.goog-tooltip:hover{display:none!important}
+.goog-text-highlight{background:none!important;box-shadow:none!important}
+</style>
+<style id="wk-feedback-css">
+/* Overlay */
+#wkFbOverlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9998;opacity:0;transition:opacity .3s;pointer-events:none;backdrop-filter:blur(4px)}
+#wkFbOverlay.show{opacity:1;pointer-events:all}
+
+/* Modal */
+#wkFbModal{position:fixed;bottom:24px;right:24px;width:340px;max-width:calc(100vw - 32px);background:linear-gradient(145deg,#13132a,#1a1a35);border:1px solid rgba(129,140,248,.35);border-radius:20px;padding:22px;z-index:9999;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px rgba(129,140,248,.1);transform:translateY(30px) scale(.96);opacity:0;transition:all .35s cubic-bezier(.34,1.56,.64,1);pointer-events:none}
+#wkFbModal.show{transform:translateY(0) scale(1);opacity:1;pointer-events:all}
+
+/* Header */
+.wkfb-head{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px}
+.wkfb-icon{width:36px;height:36px;background:linear-gradient(135deg,#6366f1,#a855f7);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.wkfb-titles{flex:1;margin:0 10px}
+.wkfb-title{font-family:'Bricolage Grotesque',sans-serif;font-size:15px;font-weight:700;color:#f0f0f8;line-height:1.2}
+.wkfb-sub{font-size:11px;color:#9a9ab0;margin-top:2px}
+.wkfb-close{background:rgba(255,255,255,.08);border:none;border-radius:8px;width:26px;height:26px;cursor:pointer;color:#9a9ab0;font-size:15px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .15s}
+.wkfb-close:hover{background:rgba(248,113,113,.2);color:#f87171}
+
+/* Stars */
+.wkfb-stars-label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:#9a9ab0;margin-bottom:7px}
+.wkfb-stars{display:flex;gap:5px;margin-bottom:14px}
+.wkfb-star{font-size:26px;cursor:pointer;transition:transform .12s;line-height:1;filter:grayscale(1) opacity(.4);user-select:none}
+.wkfb-star.active,.wkfb-star:hover{filter:none;transform:scale(1.18)}
+.wkfb-star.active{filter:drop-shadow(0 0 6px #fbbf24)}
+
+/* Textarea */
+.wkfb-ta{width:100%;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.12);border-radius:10px;padding:10px 12px;font-size:13px;color:#f0f0f8;font-family:'Instrument Sans',sans-serif;resize:none;outline:none;transition:border-color .15s;box-sizing:border-box}
+.wkfb-ta::placeholder{color:#6e6e8c}
+.wkfb-ta:focus{border-color:rgba(129,140,248,.6);background:rgba(255,255,255,.09)}
+
+/* Quick tags */
+.wkfb-tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px}
+.wkfb-tag{padding:4px 11px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);font-size:11px;color:#a8a8c0;cursor:pointer;transition:all .15s;user-select:none}
+.wkfb-tag:hover,.wkfb-tag.sel{background:rgba(129,140,248,.2);border-color:rgba(129,140,248,.5);color:#f0f0f8}
+
+/* Submit */
+.wkfb-submit{width:100%;padding:11px;background:linear-gradient(135deg,#6366f1,#a855f7);border:none;border-radius:10px;color:#fff;font-size:14px;font-weight:600;cursor:pointer;font-family:'Instrument Sans',sans-serif;transition:all .18s;margin-top:4px}
+.wkfb-submit:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.wkfb-submit:disabled{opacity:.5;cursor:not-allowed;transform:none}
+
+/* Success state */
+.wkfb-success{text-align:center;padding:10px 0}
+.wkfb-success-icon{font-size:36px;margin-bottom:8px}
+.wkfb-success-msg{font-size:14px;color:#f0f0f8;font-weight:600;margin-bottom:4px}
+.wkfb-success-sub{font-size:12px;color:#9a9ab0}
+
+/* Snooze link */
+.wkfb-snooze{text-align:center;margin-top:10px}
+.wkfb-snooze a{font-size:11px;color:#6e6e8c;cursor:pointer;text-decoration:none}
+.wkfb-snooze a:hover{color:#a8a8c0}
+
+/* Floating tab when dismissed */
+#wkFbTab{position:fixed;bottom:20px;right:-90px;background:linear-gradient(135deg,#6366f1,#a855f7);color:#fff;border:none;border-radius:99px 0 0 99px;padding:9px 14px 9px 16px;font-size:12px;font-weight:600;cursor:pointer;z-index:9997;box-shadow:0 4px 18px rgba(129,140,248,.4);transition:right .4s cubic-bezier(.34,1.56,.64,1);font-family:'Instrument Sans',sans-serif;display:flex;align-items:center;gap:6px}
+#wkFbTab.show{right:0}
+
+/* Star display on page (rating badge) */
+.wkfb-rating-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.25);border-radius:99px;padding:4px 12px;font-size:12px;color:#fbbf24;font-weight:600;margin-left:8px}
+</style>
+<style>
+/* Theme-fix compatibility: map newer tool markup onto canonical components */
+.calc-box .grid{display:block}
+.calc-box .grid>div{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.calc-box .grid>div>label{font-size:13px;color:var(--txt2);font-weight:500;min-width:150px;flex-shrink:0}
+.calc-box .hint{flex-basis:100%;margin:-4px 0 2px 158px;font-size:12px;color:var(--txt3)}
+input[type=datetime-local]{flex:1;border:1.5px solid var(--bdr);border-radius:8px;padding:9px 11px;font-size:14px;font-family:var(--fb);min-width:0}
+.result{display:none;margin-top:14px;border-radius:10px;padding:13px 17px}
+.result.show{display:block}
+.result .amt,.result .big{font-family:var(--ff);font-size:22px;font-weight:800;color:#f0f0f8;line-height:1.25}
+.result table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+.result td{padding:6px 0;border-bottom:1px solid var(--border);color:var(--txt2)}
+.result tr:last-child td{border-bottom:none}
+.result td:last-child{text-align:right;font-weight:600;color:#f0f0f8}
+.result p{color:var(--txt2);margin:6px 0 0}
+.warn{color:var(--amber);font-weight:600}
+.btn{border:0;border-radius:9px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;margin-top:14px}
+.note{font-size:12px;color:var(--txt3);margin-top:24px}
+.ftop{max-width:1080px;margin:0 auto 30px;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1fr;gap:26px}
+.fbot{max-width:1080px;margin:0 auto}
+@media(max-width:600px){.calc-box .grid>div{flex-direction:column;align-items:flex-start}.calc-box .grid>div>label{min-width:auto}.calc-box .hint{margin-left:0}.calc-box .grid input,.calc-box .grid select{width:100%}.ftop{grid-template-columns:1fr 1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Time Zone Converter — World City Times","url":"https://www.myworkkits.com/timezone-converter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MyWorkKits","item":"https://www.myworkkits.com/"},{"@type":"ListItem","position":2,"name":"Free Online Tools","item":"https://www.myworkkits.com/"},{"@type":"ListItem","position":3,"name":"Time Zone Converter — World City Times","item":"https://www.myworkkits.com/timezone-converter.html"}]}</script>
 </head>
 <body>
-<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<div class="wk-bg"><div class="wk-blob wk-blob1"></div><div class="wk-blob wk-blob2"></div></div>
+<div class="curr-modal" id="currModal">
+  <div class="curr-box">
+    <h3>Choose your currency</h3>
+    <div class="cg" id="currGrid"></div>
+    <button class="cclose" onclick="document.getElementById('currModal').classList.remove('open')">Close</button>
+  </div>
+</div>
+<nav>
+  <a class="logo" href="/index.html"><span class="lmark">W</span>MyWorkKit</a>
+  <div class="nright">
+    <button class="loc-pill" onclick="document.getElementById('currModal').classList.add('open')">
+      <span id="locFlag">🌍</span>&nbsp;<span id="locLabel">USD</span>
+    </button>
+    <a class="nav-all" href="/index.html">← All tools</a>
+  </div>
+<div class="wk-lang"><select onchange="wkSetLang(this.value)" aria-label="Select language">
+<option value="en">🌐 EN</option>
+<option value="ar">العربية</option>
+<option value="hi">हिन्दी</option>
+<option value="ur">اردو</option>
+<option value="ta">தமிழ்</option>
+<option value="ml">മലയാളം</option>
+<option value="bn">বাংলা</option>
+<option value="tl">Filipino</option>
+<option value="fa">فارسی</option>
+<option value="fr">Français</option>
+<option value="es">Español</option>
+<option value="de">Deutsch</option>
+<option value="pt">Português</option>
+<option value="ru">Русский</option>
+<option value="tr">Türkçe</option>
+<option value="id">Indonesia</option>
+<option value="zh-CN">中文</option>
+</select></div></nav>
 <main class="page">
-<div class="bc"><a href="/">MyWorkKits</a> › Time Zone Converter</div>
-<span class="ptag">Lifestyle · Time</span>
+<div class="bc"><a href="/index.html">MyWorkKit</a><span>›</span><span>Time Zone Converter</span></div>
+<div class="phero">
+<div class="ptag">Lifestyle · Time</div>
 <h1>Time Zone Converter — World City Times</h1>
 <p class="intro">Convert any date and time between world cities — Dubai to India, London to New York — with daylight saving time handled automatically by your browser.</p>
 <div class="kpills"><span class="kp">time zone converter</span><span class="kp">world clock</span><span class="kp">dubai to india time</span><span class="kp">time difference calculator</span></div>
+</div>
 <section class="calc-box"><h2>Convert time</h2><div class="grid">
 <div><label for="when">Date &amp; time</label><input id="when" type="datetime-local"></div>
 <div><label for="from">From</label><select id="from"></select></div>
 <div><label for="to">To</label><select id="to"></select></div></div><div class="result" id="result" aria-live="polite"></div></section>
 <h2 class="s">Scheduling across time zones</h2>
-<p>Remote teams and families spread across countries constantly convert meeting and call times. Enter the time in the sender's city and read it in yours — this tool uses your browser's IANA time-zone database, so daylight saving changes in places like London and New York are applied for the exact date you pick. Dubai (GST, UTC+4) and India (IST, UTC+5:30) never change clocks, so their difference is always 1 hour 30 minutes.</p>
+<p class="b">Remote teams and families spread across countries constantly convert meeting and call times. Enter the time in the sender's city and read it in yours — this tool uses your browser's IANA time-zone database, so daylight saving changes in places like London and New York are applied for the exact date you pick. Dubai (GST, UTC+4) and India (IST, UTC+5:30) never change clocks, so their difference is always 1 hour 30 minutes.</p>
 <div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
 <div class="faq-item"><button class="faq-q" aria-expanded="false">What is the time difference between Dubai and India? <i>+</i></button><div class="faq-a"><p>India is 1 hour 30 minutes ahead of Dubai, all year round.</p></div></div>
 <div class="faq-item"><button class="faq-q" aria-expanded="false">Does it handle daylight saving? <i>+</i></button><div class="faq-a"><p>Yes. Conversion uses the IANA database for the specific date, so DST is applied correctly.</p></div></div>
@@ -120,7 +445,294 @@ textarea{min-height:110px;resize:vertical}
    '<tr><td>'+from.options[from.selectedIndex].text+'</td><td>'+fmt(from.value)+'</td></tr>'+
    '<tr><td>'+to.options[to.selectedIndex].text+'</td><td>'+fmt(to.value)+'</td></tr></table>';}
  [when,from,to].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});calc();})();
-document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+
+</script>
+
+<footer>
+  <div class="ftop">
+    <div class="fbrand">
+      <a class="logo" href="/"><span class="lm">W</span>MyWorkKits</a>
+      <p>58 free money and work tools for the UAE &amp; India. No sign-up — your inputs stay in your browser.</p>
+    </div>
+    <div class="fcol"><h4>🇦🇪 UAE</h4>
+      <a href="/uae-gratuity-calculator.html">UAE gratuity calculator</a>
+      <a href="/uae-rent-cheque-calculator.html">UAE rent cheques</a>
+      <a href="/uae-leave-salary-calculator.html">UAE leave salary</a>
+      <a href="/uae-salary-breakup-calculator.html">UAE salary breakup</a>
+      <a href="/uae-car-loan-calculator.html">UAE car loan</a>
+      <a href="/uae-mortgage-calculator.html">UAE mortgage</a>
+      <a href="/uae-gold-calculator.html">UAE gold price</a>
+    </div>
+    <div class="fcol"><h4>Finance</h4>
+      <a href="/loan-emi-calculator.html">Loan / EMI calculator</a>
+      <a href="/vat-calculator.html">VAT calculator</a>
+      <a href="/gst-calculator-india.html">GST India</a>
+      <a href="/income-tax-calculator.html">Income tax (India)</a>
+      <a href="/sip-calculator.html">SIP calculator</a>
+      <a href="/budget-planner.html">Budget planner</a>
+      <a href="/currency-converter.html">Currency converter</a>
+    </div>
+    <div class="fcol"><h4>Work &amp; PDF</h4>
+      <a href="/resume-builder.html">Resume builder</a>
+      <a href="/ats-checker.html">ATS resume checker</a>
+      <a href="/invoice-generator.html">Invoice numbers</a>
+      <a href="/qr-code-generator.html">QR code generator</a>
+      <a href="/merge-pdf.html">Merge PDF</a>
+      <a href="/compress-pdf.html">Compress PDF</a>
+      <a href="/word-counter.html">Word counter</a>
+    </div>
+    <div class="fcol"><h4>Health</h4>
+      <a href="/bmi-calculator.html">BMI calculator</a>
+      <a href="/calorie-calculator.html">Calorie calculator</a>
+      <a href="/age-calculator.html">Age calculator</a>
+      <a href="/trip-cost-calculator.html">Trip cost calculator</a>
+      <a href="/timezone-converter.html">Time zone converter</a>
+    </div>
+  </div>
+  <div class="fbot">
+    <span>© 2026 MyWorkKits · www.myworkkits.com</span>
+    <span>58 tools · No sign-up · Free forever</span>
+  </div>
+</footer>
+<script>// Shared across all pages — currency detection, utilities, nav
+const CURRENCIES=[
+  {code:'USD',sym:'$',flag:'🇺🇸'},{code:'EUR',sym:'€',flag:'🇪🇺'},
+  {code:'GBP',sym:'£',flag:'🇬🇧'},{code:'AED',sym:'AED',flag:'🇦🇪'},
+  {code:'SAR',sym:'SAR',flag:'🇸🇦'},{code:'INR',sym:'₹',flag:'🇮🇳'},
+  {code:'PKR',sym:'₨',flag:'🇵🇰'},{code:'PHP',sym:'₱',flag:'🇵🇭'},
+  {code:'NGN',sym:'₦',flag:'🇳🇬'},{code:'CAD',sym:'C$',flag:'🇨🇦'},
+  {code:'AUD',sym:'A$',flag:'🇦🇺'},{code:'EGP',sym:'E£',flag:'🇪🇬'},
+];
+const FX={USD:1,EUR:1.08,GBP:1.27,AED:0.272,SAR:0.267,INR:0.012,PKR:0.0036,PHP:0.018,NGN:0.00065,CAD:0.74,AUD:0.65,EGP:0.021,JPY:0.0067};
+function detectCurrency(){
+  try{
+    const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
+    if(tz.includes('Dubai')||tz.includes('Abu_Dhabi'))return CURRENCIES.find(c=>c.code==='AED');
+    if(tz.includes('Riyadh'))return CURRENCIES.find(c=>c.code==='SAR');
+    if(tz.includes('Kolkata'))return CURRENCIES.find(c=>c.code==='INR');
+    if(tz.includes('Karachi'))return CURRENCIES.find(c=>c.code==='PKR');
+    if(tz.includes('Manila'))return CURRENCIES.find(c=>c.code==='PHP');
+    if(tz.includes('Lagos'))return CURRENCIES.find(c=>c.code==='NGN');
+    if(tz.includes('Cairo'))return CURRENCIES.find(c=>c.code==='EGP');
+    if(tz.includes('London'))return CURRENCIES.find(c=>c.code==='GBP');
+    if(tz.includes('Paris')||tz.includes('Berlin'))return CURRENCIES.find(c=>c.code==='EUR');
+    if(tz.includes('Toronto')||tz.includes('Vancouver'))return CURRENCIES.find(c=>c.code==='CAD');
+    if(tz.includes('Sydney'))return CURRENCIES.find(c=>c.code==='AUD');
+  }catch(e){}
+  return CURRENCIES.find(c=>c.code==='USD');
+}
+let CUR=(()=>{try{const s=localStorage.getItem('wk_cur');if(s)return JSON.parse(s);}catch(e){}return detectCurrency();})();
+function saveCur(c){CUR=c;localStorage.setItem('wk_cur',JSON.stringify(c));document.querySelectorAll('.csym').forEach(el=>el.textContent=c.sym);document.getElementById('locLabel').textContent=c.code;document.getElementById('locFlag').textContent=c.flag;}
+function buildCurrModal(){
+  const g=document.getElementById('currGrid');
+  if(!g)return;
+  g.innerHTML=CURRENCIES.map(c=>`<button class="copt${c.code===CUR.code?' sel':''}" onclick="saveCur({code:'${c.code}',sym:'${c.sym}',flag:'${c.flag}'});buildCurrModal();document.getElementById('currModal').classList.remove('open')"><span style="font-size:18px;display:block">${c.flag}</span><span style="font-size:12px;font-weight:600">${c.code}</span><span style="font-size:10px;color:var(--ink4)">${c.sym}</span></button>`).join('');
+}
+function f(n,d=2){return isNaN(n)||!isFinite(n)?'—':Number(n).toLocaleString(undefined,{maximumFractionDigits:d,minimumFractionDigits:d});}
+function fc(n){return CUR.sym+' '+f(n);}
+function res(id,html){const e=document.getElementById(id);if(e)e.innerHTML=html;}
+function setMBs(sel,active){document.querySelectorAll(sel).forEach(b=>b.classList.toggle('on',b===active));}
+function initPage(){
+  const fl=document.getElementById('locFlag'),lb=document.getElementById('locLabel');
+  if(fl)fl.textContent=CUR.flag||'🌍';
+  if(lb)lb.textContent=CUR.code||'USD';
+  document.querySelectorAll('.csym').forEach(el=>el.textContent=CUR.sym);
+  buildCurrModal();
+  document.querySelectorAll('.faq-q').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const a=btn.nextElementSibling,open=a.classList.contains('open');
+      document.querySelectorAll('.faq-a').forEach(x=>x.classList.remove('open'));
+      document.querySelectorAll('.faq-q').forEach(b=>{b.classList.remove('open');b.setAttribute('aria-expanded','false');});
+      if(!open){a.classList.add('open');btn.classList.add('open');btn.setAttribute('aria-expanded','true');}
+    });
+  });
+  const modal=document.getElementById('currModal');
+  if(modal)modal.addEventListener('click',function(e){if(e.target===this)this.classList.remove('open');});
+  const dismiss=document.getElementById('adDismiss');
+  if(dismiss)dismiss.addEventListener('click',()=>document.getElementById('stickyAd').style.display='none');
+}
+
+window.addEventListener('DOMContentLoaded',initPage);
+</script>
+<script id="wk-no-auto-translate">
+(function(){
+  // Page defaults to English. Only clear Google's cookie if the user has NOT
+  // deliberately chosen a language this session — this stops auto-translation
+  // by browser language while still honouring the user's own choice as they browse.
+  try{
+    if(!sessionStorage.getItem('wk_lang_choice')){
+      document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';
+      document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain='+location.hostname;
+      document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=.'+location.hostname;
+    }
+  }catch(e){}
+})();
+</script><script>
+function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'ar,hi,ur,ta,ml,bn,fr,es,de,zh-CN,ru,tl,fa,id,tr,pt',autoDisplay:false},'google_translate_element');}
+function wkSetLang(lang){
+  try{
+    if(lang==='en'){sessionStorage.removeItem('wk_lang_choice');document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';location.reload();return;}
+    sessionStorage.setItem('wk_lang_choice',lang);
+  }catch(e){}
+  var tries=0;
+  (function trySet(){
+    var sel=document.querySelector('#google_translate_element select')||document.querySelector('select.goog-te-combo');
+    if(sel){sel.value=lang;sel.dispatchEvent(new Event('change'));}
+    else if(tries++<20){setTimeout(trySet,150);}
+  })();
+}
+</script><script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+<script id="wk-feedback-js">
+(function(){
+  // ── Config ──────────────────────────────────────────────────────────────────
+  const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwLHiFGv2-Gkjdq9myP8wqX8zLvcAIbejRGKHgOTZclD4FPRbx0nzWJtjO_vVc7idcZ-w/exec';
+  const TRIGGER_MS = 60000; // 1 minute
+  const SNOOZE_DAYS = 3;
+
+  // ── Tool name from page title ────────────────────────────────────────────────
+  const rawTitle = document.title || '';
+  const toolName = rawTitle.split('|')[0].split('—')[0].replace(/^Free\s+/i,'').trim() || 'This tool';
+  document.getElementById('wkfb-tool-name').textContent = toolName;
+  const pageUrl = window.location.pathname;
+
+  // ── State ────────────────────────────────────────────────────────────────────
+  let selectedStar = 0;
+  let hasShown = false;
+
+  // ── Check snooze ────────────────────────────────────────────────────────────
+  function isSnoozed() {
+    try {
+      const s = localStorage.getItem('wkfb_snooze_'+pageUrl);
+      if (!s) return false;
+      return Date.now() < parseInt(s);
+    } catch(e){ return false; }
+  }
+  function setSnooze() {
+    try { localStorage.setItem('wkfb_snooze_'+pageUrl, Date.now() + SNOOZE_DAYS*86400000); } catch(e){}
+  }
+
+  // ── Trigger after 1 min of engagement ───────────────────────────────────────
+  let engageTimer = null;
+  function startTimer() {
+    if (isSnoozed() || hasShown) return;
+    engageTimer = setTimeout(() => {
+      if (!isSnoozed() && !hasShown) wkFbOpen();
+    }, TRIGGER_MS);
+  }
+  function resetTimer() {
+    clearTimeout(engageTimer);
+    startTimer();
+  }
+
+  // Only start timer on user interaction (not just page load)
+  ['click','keydown','scroll','touchstart'].forEach(ev =>
+    document.addEventListener(ev, resetTimer, {once:true, passive:true})
+  );
+  // Also start on page load in case user is already reading
+  setTimeout(startTimer, 2000);
+
+  // ── Open / close ────────────────────────────────────────────────────────────
+  window.wkFbOpen = function() {
+    hasShown = true;
+    document.getElementById('wkFbModal').classList.add('show');
+    document.getElementById('wkFbOverlay').classList.add('show');
+    document.getElementById('wkFbTab').classList.remove('show');
+    // Pre-fill any saved star rating for this page
+    const saved = getSavedRating();
+    if (saved) wkFbSetStar(saved, true);
+  };
+
+  window.wkFbClose = function() {
+    document.getElementById('wkFbModal').classList.remove('show');
+    document.getElementById('wkFbOverlay').classList.remove('show');
+    // Show the floating tab
+    setTimeout(() => document.getElementById('wkFbTab').classList.add('show'), 400);
+  };
+
+  window.wkFbSnooze = function() {
+    setSnooze();
+    wkFbClose();
+  };
+
+  // Close on overlay click
+  document.getElementById('wkFbOverlay').addEventListener('click', wkFbSnooze);
+
+  // ── Stars ────────────────────────────────────────────────────────────────────
+  window.wkFbSetStar = function(val, silent) {
+    selectedStar = val;
+    document.querySelectorAll('.wkfb-star').forEach(s => {
+      s.classList.toggle('active', parseInt(s.dataset.v) <= val);
+    });
+    if (!silent) saveRating(val);
+  };
+
+  function saveRating(val) {
+    try { localStorage.setItem('wkfb_rating_'+pageUrl, val); } catch(e){}
+  }
+  function getSavedRating() {
+    try { return parseInt(localStorage.getItem('wkfb_rating_'+pageUrl))||0; } catch(e){ return 0; }
+  }
+
+  // ── Tags ─────────────────────────────────────────────────────────────────────
+  window.wkFbToggleTag = function(el) { el.classList.toggle('sel'); };
+
+  // ── Submit ────────────────────────────────────────────────────────────────────
+  window.wkFbSubmit = async function() {
+    const text = document.getElementById('wkfbText').value.trim();
+    const tags = [...document.querySelectorAll('.wkfb-tag.sel')].map(t=>t.textContent.trim()).join(', ');
+    const btn = document.getElementById('wkfbSubmit');
+
+    if (!selectedStar && !text && !tags) {
+      document.getElementById('wkfbText').placeholder = 'Please rate or leave a comment first…';
+      document.getElementById('wkfbText').focus();
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+
+    const payload = {
+      tool: toolName,
+      page: pageUrl,
+      stars: selectedStar || '—',
+      tags: tags || '—',
+      comment: text || '—',
+      timestamp: new Date().toISOString(),
+      userAgent: navigator.userAgent.substring(0,80)
+    };
+
+    try {
+      await fetch(SHEET_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify(payload)
+      });
+    } catch(e) {
+      // no-cors always throws but still sends — ignore
+    }
+
+    // Save rating locally regardless
+    if (selectedStar) saveRating(selectedStar);
+    // Mark as submitted so we don't ask again for a while
+    try { localStorage.setItem('wkfb_done_'+pageUrl, Date.now()); } catch(e){}
+
+    // Show success
+    document.getElementById('wkfb-form-body').style.display = 'none';
+    document.getElementById('wkfb-success').style.display = 'block';
+    setTimeout(wkFbClose, 2500);
+  };
+
+  // ── Show floating tab after 5s if already submitted ─────────────────────────
+  try {
+    const done = localStorage.getItem('wkfb_done_'+pageUrl);
+    if (done) {
+      setTimeout(() => document.getElementById('wkFbTab').classList.add('show'), 5000);
+      hasShown = true;
+    }
+  } catch(e){}
+
+})();
 </script>
 </body>
 </html>
