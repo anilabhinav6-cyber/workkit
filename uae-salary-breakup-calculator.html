@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Salary Breakup Calculator — Basic, HRA & Allowances | MyWorkKits</title>
+<meta name="description" content="Free UAE salary breakup calculator. Split gross salary into basic, housing (HRA), transport and other allowances, with daily and hourly rates and gratuity accrual.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/uae-salary-breakup-calculator.html">
+<meta property="og:title" content="UAE Salary Breakup Calculator — Basic, HRA & Allowances | MyWorkKits">
+<meta property="og:description" content="Split your UAE gross salary into basic, housing, transport and other allowances — and see why the basic percentage matters for gratuity.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/uae-salary-breakup-calculator.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a normal basic salary percentage in the UAE?","acceptedAnswer":{"@type":"Answer","text":"There is no legal minimum on the mainland. Most contracts set basic at 50\u201360% of gross salary, with the rest as housing, transport and other allowances. In the DIFC, the basic wage used for end-of-service pay cannot be less than 50% of total pay."}},{"@type":"Question","name":"Why does basic salary matter if my total pay is the same?","acceptedAnswer":{"@type":"Answer","text":"Gratuity, overtime and unused-leave pay are calculated on basic salary only. A higher basic percentage means a bigger end-of-service payout and higher overtime rates, for exactly the same monthly take-home."}},{"@type":"Question","name":"How do I calculate daily and hourly salary in the UAE?","acceptedAnswer":{"@type":"Answer","text":"The labour law counts a month as 30 days, so daily wage is monthly salary divided by 30. Hourly wage is the daily wage divided by 8 for a standard working day. For gratuity and overtime, use the basic salary figure, not gross."}},{"@type":"Question","name":"Is HRA taxed in the UAE?","acceptedAnswer":{"@type":"Answer","text":"No. The UAE has no personal income tax, so housing allowance is not taxed and there is no HRA exemption to claim \u2014 unlike India. The split only matters for end-of-service calculations."}},{"@type":"Question","name":"What counts as gross salary?","acceptedAnswer":{"@type":"Answer","text":"Gross salary is basic salary plus all cash allowances \u2014 housing, transport and any others in your contract \u2014 before deductions."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input,select{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus,select:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+</style>
+
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › UAE Salary Breakup Calculator</div>
+<span class="ptag">Finance · UAE</span>
+<h1>UAE Salary Breakup Calculator — Basic, HRA & Allowances</h1>
+<p class="intro">Split a UAE gross (total) salary into basic salary, housing allowance, transport and other allowances. The split matters: gratuity, overtime and unused-leave pay are all calculated on <strong>basic salary only</strong>, so two offers with the same total can be worth very different amounts when you leave. No sign-up, nothing is stored.</p>
+<div class="kpills"><span class="kp">uae salary breakup calculator</span><span class="kp">basic salary percentage uae</span><span class="kp">salary split basic hra transport</span><span class="kp">gross to basic salary dubai</span></div>
+<section class="calc-box">
+<h2>Salary breakup calculator</h2>
+<div class="grid">
+<div><label for="gross">Gross monthly salary (AED)</label><input id="gross" type="number" min="0" step="any" value="15000"><div class="hint">Total package before any deductions.</div></div>
+<div><label for="basicpct">Basic salary (% of gross)</label><input id="basicpct" type="number" min="0" max="100" step="any" value="60"><div class="hint">Most UAE contracts set basic at 50–60% of gross.</div></div>
+<div><label for="hrapct">Housing / HRA (% of gross)</label><input id="hrapct" type="number" min="0" max="100" step="any" value="25"></div>
+<div><label for="transpct">Transport (% of gross)</label><input id="transpct" type="number" min="0" max="100" step="any" value="10"><div class="hint">The remainder is shown as other allowances.</div></div>
+</div>
+<div class="result" id="result" aria-live="polite"></div>
+</section>
+<h2 class="s">How a UAE salary breakup works</h2>
+<p>Under Federal Decree-Law No. 33 of 2021, your <strong>basic wage</strong> is the fixed amount in your employment contract, excluding allowances. Your <strong>gross salary</strong> (the law's "wage") is basic plus housing, transport and any other allowances. The law sets <strong>no minimum basic percentage</strong> on the mainland — 50–60% of gross is common market practice, and in the DIFC the basic used for end-of-service pay cannot be less than 50% of total pay.</p>
+<h3 class="s">Why the basic percentage matters</h3>
+<p>Three things you are owed are worked out on basic salary alone: <strong>end-of-service gratuity</strong> (21 days of basic pay per year for the first 5 years, 30 days after — Article 51), <strong>overtime</strong> (basic hourly rate plus 25% or 50% — Article 19), and <strong>unused annual leave</strong> paid out when you leave. A low basic percentage quietly shrinks all three, with no change to your monthly take-home.</p>
+<h3 class="s">Worked example</h3>
+<p>Gross salary AED 15,000 split 60/25/10/5: basic <strong>AED 9,000</strong>, housing AED 3,750, transport AED 1,500, other allowances AED 750. Daily basic wage = 9,000 ÷ 30 = AED 300, so gratuity accrues at 21 × 300 = <strong>AED 6,300 per year</strong> for the first five years. If basic were only 40% (AED 6,000), the same job would accrue just AED 4,200 a year — AED 10,500 less over five years for identical monthly pay.</p>
+<h3 class="s">Quick reference — gratuity accrual per year on AED 15,000 gross</h3>
+<table class="ref"><tr><th>Basic %</th><th>Monthly basic</th><th>Gratuity per year (years 1–5)</th><th>Gratuity per year (after year 5)</th></tr>
+<tr><td>40%</td><td>AED 6,000</td><td>AED 4,200</td><td>AED 6,000</td></tr>
+<tr><td>50%</td><td>AED 7,500</td><td>AED 5,250</td><td>AED 7,500</td></tr>
+<tr><td>60%</td><td>AED 9,000</td><td>AED 6,300</td><td>AED 9,000</td></tr>
+<tr><td>70%</td><td>AED 10,500</td><td>AED 7,350</td><td>AED 10,500</td></tr></table>
+<p>Before signing an offer, always ask for the basic figure in writing — it is the number in your MOHRE-registered contract that counts, not the total in the offer letter.</p>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is a normal basic salary percentage in the UAE? <i>+</i></button><div class="faq-a"><p>There is no legal minimum on the mainland. Most contracts set basic at 50–60% of gross salary, with the rest as housing, transport and other allowances. In the DIFC, the basic wage used for end-of-service pay cannot be less than 50% of total pay.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Why does basic salary matter if my total pay is the same? <i>+</i></button><div class="faq-a"><p>Gratuity, overtime and unused-leave pay are calculated on basic salary only. A higher basic percentage means a bigger end-of-service payout and higher overtime rates, for exactly the same monthly take-home.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How do I calculate daily and hourly salary in the UAE? <i>+</i></button><div class="faq-a"><p>The labour law counts a month as 30 days, so daily wage is monthly salary divided by 30. Hourly wage is the daily wage divided by 8 for a standard working day. For gratuity and overtime, use the basic salary figure, not gross.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Is HRA taxed in the UAE? <i>+</i></button><div class="faq-a"><p>No. The UAE has no personal income tax, so housing allowance is not taxed and there is no HRA exemption to claim — unlike India. The split only matters for end-of-service calculations.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What counts as gross salary? <i>+</i></button><div class="faq-a"><p>Gross salary is basic salary plus all cash allowances — housing, transport and any others in your contract — before deductions.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/uae-gratuity-calculator.html" class="rc"><div class="rt">UAE gratuity calculator</div><div class="rd">End of service benefits</div></a>
+<a href="/uae-leave-salary-calculator.html" class="rc"><div class="rt">UAE leave salary calculator</div><div class="rd">Annual leave & encashment</div></a>
+<a href="/uae-overtime-calculator.html" class="rc"><div class="rt">UAE overtime calculator</div><div class="rd">25% & 50% overtime rates</div></a>
+<a href="/salary-calculator.html" class="rc"><div class="rt">Salary calculator</div><div class="rd">Monthly → daily & hourly rate</div></a>
+</div>
+<p class="note">General information based on Federal Decree-Law No. 33 of 2021. Your contract and free-zone rules (DIFC/ADGM) can differ. This is an estimate, not legal or financial advice.</p>
+</main>
+<script>
+(function(){
+  var gross=document.getElementById('gross'),bp=document.getElementById('basicpct'),hp=document.getElementById('hrapct'),tp=document.getElementById('transpct'),out=document.getElementById('result');
+  function fmt(n){return 'AED '+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function calc(){
+    var g=parseFloat(gross.value),b=parseFloat(bp.value)||0,h=parseFloat(hp.value)||0,t=parseFloat(tp.value)||0;
+    if(!(g>0)){out.className='result';out.innerHTML='';return;}
+    var other=100-b-h-t;
+    if(other<0){out.className='result show';out.innerHTML='<p class="warn">Percentages add up to more than 100%. Reduce basic, housing or transport.</p>';return;}
+    var basic=g*b/100,hra=g*h/100,trans=g*t/100,oth=g*other/100;
+    out.className='result show';
+    out.innerHTML='<div class="amt">'+fmt(basic)+'</div><p>monthly basic salary ('+b+'% of gross)</p><table>'+
+      '<tr><td>Basic salary</td><td>'+fmt(basic)+'</td></tr>'+
+      '<tr><td>Housing / HRA ('+h+'%)</td><td>'+fmt(hra)+'</td></tr>'+
+      '<tr><td>Transport ('+t+'%)</td><td>'+fmt(trans)+'</td></tr>'+
+      '<tr><td>Other allowances ('+other.toFixed(1)+'%)</td><td>'+fmt(oth)+'</td></tr>'+
+      '<tr><td>Annual gross salary</td><td>'+fmt(g*12)+'</td></tr>'+
+      '<tr><td>Daily gross wage (÷ 30)</td><td>'+fmt(g/30)+'</td></tr>'+
+      '<tr><td>Hourly gross wage (÷ 30 ÷ 8)</td><td>'+fmt(g/240)+'</td></tr>'+
+      '<tr><td>Daily basic wage (÷ 30)</td><td>'+fmt(basic/30)+'</td></tr>'+
+      '<tr><td>Hourly basic wage (÷ 30 ÷ 8)</td><td>'+fmt(basic/240)+'</td></tr>'+
+      '<tr><td>Gratuity accrual per year (years 1–5)</td><td>'+fmt(basic/30*21)+'</td></tr>'+
+      '<tr><td>Gratuity accrual per year (after year 5)</td><td>'+fmt(basic)+'</td></tr></table>'+
+      (b<50?'<p class="warn">Basic below 50% of gross reduces your gratuity, overtime and leave payout — worth negotiating before you sign.</p>':'');
+  }
+  [gross,bp,hp,tp].forEach(function(el){el.addEventListener('input',calc);});
+  calc();
+  document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+})();
+</script>
+</body>
+</html>

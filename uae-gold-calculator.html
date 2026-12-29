@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Gold Calculator — Price by Karat, Making Charges & VAT | MyWorkKits</title>
+<meta name="description" content="Free UAE gold price calculator. 24K, 22K, 21K and 18K gold by gram or tola, plus making charges and 5% VAT on jewellery. Enter today’s rate per gram.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/uae-gold-calculator.html">
+<meta property="og:title" content="UAE Gold Calculator — Price by Karat, Making Charges & VAT | MyWorkKits">
+<meta property="og:description" content="Calculate gold jewellery price in the UAE by karat and weight, with making charges and 5% VAT included.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/uae-gold-calculator.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is VAT charged on the full gold price or only making charges?","acceptedAnswer":{"@type":"Answer","text":"For jewellery bought by a consumer, 5% VAT applies to the full selling price \u2014 gold value plus making charges and stones. VAT only on making charges applies in specific business-to-business reverse-charge situations, not retail purchases."}},{"@type":"Question","name":"Is gold VAT-free in the UAE?","acceptedAnswer":{"@type":"Answer","text":"Only investment gold: bars and coins of at least 99% purity in tradable form are zero-rated. Gold jewellery of any karat carries 5% VAT on the full price."}},{"@type":"Question","name":"What is the difference between 22K and 24K gold?","acceptedAnswer":{"@type":"Answer","text":"24K is 99.9% pure gold; 22K is 91.6% gold alloyed with other metals for strength, which is why most jewellery is 22K, 21K or 18K. The per-gram rate scales with purity."}},{"@type":"Question","name":"How many grams is one tola?","acceptedAnswer":{"@type":"Answer","text":"One tola is 11.6638 grams."}},{"@type":"Question","name":"Why do I get less when selling gold back?","acceptedAnswer":{"@type":"Answer","text":"Buyers pay for the metal value at slightly below the day rate. Making charges and VAT paid at purchase are not recovered."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input,select{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus,select:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+</style>
+
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › UAE Gold Calculator</div>
+<span class="ptag">Finance · UAE</span>
+<h1>UAE Gold Calculator — Price by Karat, Making Charges & VAT</h1>
+<p class="intro">Work out what a gold piece should cost in a UAE shop: enter today’s board rate per gram for the karat, the weight, and the making charge. Remember the key rule — <strong>5% VAT applies to the full jewellery price, gold plus making charges</strong>, not just the making charge. No sign-up, nothing is stored.</p>
+<div class="kpills"><span class="kp">uae gold calculator</span><span class="kp">gold price calculator dubai</span><span class="kp">22k gold price per gram</span><span class="kp">gold making charges vat uae</span></div>
+<section class="calc-box">
+<h2>Gold price calculator</h2>
+<div class="grid">
+<div><label for="karat">Karat</label><select id="karat"><option value="24">24K (99.9% pure)</option><option value="22" selected>22K (91.6% pure)</option><option value="21">21K (87.5% pure)</option><option value="18">18K (75% pure)</option></select></div>
+<div><label for="rate">Today's rate per gram for this karat (AED)</label><input id="rate" type="number" min="0" step="any" value="400"><div class="hint">Use the shop board rate for the selected karat.</div></div>
+<div><label for="weight">Weight</label><input id="weight" type="number" min="0" step="any" value="10"></div>
+<div><label for="unit">Weight unit</label><select id="unit"><option value="g" selected>Grams</option><option value="tola">Tola (11.6638 g)</option></select></div>
+<div><label for="making">Making charges (% of gold value)</label><input id="making" type="number" min="0" step="any" value="8"><div class="hint">Often quoted per gram or as a percentage — this is the negotiable part.</div></div>
+<div><label for="vattype">Purchase type</label><select id="vattype"><option value="jewellery" selected>Jewellery — 5% VAT on full price</option><option value="investment">Investment gold bar/coin (99%+) — 0% VAT</option></select></div>
+</div>
+<div class="result" id="result" aria-live="polite"></div>
+</section>
+<h2 class="s">How gold jewellery is priced in the UAE</h2>
+<p>A gold bill has three parts: <strong>the metal</strong> (net weight × the day's rate per gram for that karat), <strong>the making charge</strong> (the shop's workmanship fee, quoted per gram or as a percentage — the only negotiable part), and <strong>5% VAT on the total of both</strong>. Jewellery of any karat, even 24K, is standard-rated: VAT is charged on the full selling price including gold value, making charges and stones. Applying VAT only to the making charge is a common misunderstanding.</p>
+<p>The exception is <strong>investment gold</strong> — bars and coins of at least 99% purity in a form traded on global bullion markets are <strong>zero-rated (0% VAT)</strong>. A 24K necklace is not investment gold, however pure it is.</p>
+<h3 class="s">Worked example</h3>
+<p>10 grams of 22K at AED 400 per gram, making charges 8%. Gold value = AED 4,000. Making = AED 320. VAT = 5% of 4,320 = AED 216. Total = <strong>AED 4,536</strong>. When you sell the piece back, a buyer pays for the metal only — making charges and VAT are gone the moment you leave the shop, which is why lower making charges matter.</p>
+<h3 class="s">Karat purity reference</h3>
+<table class="ref"><tr><th>Karat</th><th>Purity</th><th>Rate vs 24K rate</th></tr>
+<tr><td>24K</td><td>99.9%</td><td>100%</td></tr>
+<tr><td>22K</td><td>91.6%</td><td>≈ 91.7%</td></tr>
+<tr><td>21K</td><td>87.5%</td><td>87.5%</td></tr>
+<tr><td>18K</td><td>75%</td><td>75%</td></tr></table>
+<p>One tola = 11.6638 grams, the traditional unit still used by many South Asian buyers. Always check the net gold weight on the invoice — stones and enamel are not gold — and keep the tax invoice for exchange, resale and insurance.</p>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Is VAT charged on the full gold price or only making charges? <i>+</i></button><div class="faq-a"><p>For jewellery bought by a consumer, 5% VAT applies to the full selling price — gold value plus making charges and stones. VAT only on making charges applies in specific business-to-business reverse-charge situations, not retail purchases.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Is gold VAT-free in the UAE? <i>+</i></button><div class="faq-a"><p>Only investment gold: bars and coins of at least 99% purity in tradable form are zero-rated. Gold jewellery of any karat carries 5% VAT on the full price.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is the difference between 22K and 24K gold? <i>+</i></button><div class="faq-a"><p>24K is 99.9% pure gold; 22K is 91.6% gold alloyed with other metals for strength, which is why most jewellery is 22K, 21K or 18K. The per-gram rate scales with purity.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How many grams is one tola? <i>+</i></button><div class="faq-a"><p>One tola is 11.6638 grams.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Why do I get less when selling gold back? <i>+</i></button><div class="faq-a"><p>Buyers pay for the metal value at slightly below the day rate. Making charges and VAT paid at purchase are not recovered.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/vat-calculator.html" class="rc"><div class="rt">VAT calculator UAE</div><div class="rd">Add or remove 5% VAT</div></a>
+<a href="/currency-converter.html" class="rc"><div class="rt">Currency converter</div><div class="rd">12 major currencies</div></a>
+<a href="/uae-salary-breakup-calculator.html" class="rc"><div class="rt">UAE salary breakup</div><div class="rd">Basic, HRA & allowances</div></a>
+<a href="/budget-planner.html" class="rc"><div class="rt">Budget planner</div><div class="rd">Plan budget, download PDF</div></a>
+</div>
+<p class="note">Estimate using the rate you enter — gold rates change daily. VAT treatment per UAE Federal Tax Authority guidance: jewellery standard-rated at 5% on the full price; investment gold of 99%+ purity zero-rated. General information, not tax advice.</p>
+</main>
+<script>
+(function(){
+  var karat=document.getElementById('karat'),rate=document.getElementById('rate'),weight=document.getElementById('weight'),unit=document.getElementById('unit'),making=document.getElementById('making'),vattype=document.getElementById('vattype'),out=document.getElementById('result');
+  function fmt(n){return 'AED '+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function calc(){
+    var k=parseFloat(karat.value),rt=parseFloat(rate.value),w=parseFloat(weight.value),mk=parseFloat(making.value)||0;
+    if(!(rt>0)||!(w>0)){out.className='result';out.innerHTML='';return;}
+    var grams=unit.value==='tola'?w*11.6638:w;
+    var gold=grams*rt,makingAmt=gold*mk/100,subtotal=gold+makingAmt;
+    var vat=vattype.value==='jewellery'?subtotal*0.05:0,total=subtotal+vat;
+    var purity={24:'99.9%',22:'91.6%',21:'87.5%',18:'75%'}[k];
+    out.className='result show';
+    out.innerHTML='<div class="amt">'+fmt(total)+'</div><p>total price · '+grams.toFixed(3)+' g of '+k+'K ('+purity+' pure)</p><table>'+
+      '<tr><td>Gold value ('+grams.toFixed(3)+' g × '+fmt(rt)+')</td><td>'+fmt(gold)+'</td></tr>'+
+      '<tr><td>Making charges ('+mk+'%)</td><td>'+fmt(makingAmt)+'</td></tr>'+
+      '<tr><td>Subtotal before VAT</td><td>'+fmt(subtotal)+'</td></tr>'+
+      '<tr><td>VAT '+(vattype.value==='jewellery'?'(5% on full price)':'(0% investment gold)')+'</td><td>'+fmt(vat)+'</td></tr>'+
+      '<tr><td>Equivalent 24K rate per gram</td><td>'+fmt(rt*24/k)+'</td></tr>'+
+      '<tr><td>Price per gram (all-in)</td><td>'+fmt(total/grams)+'</td></tr></table>'+
+      (vattype.value==='investment'&&k<24?'<p class="warn">Investment gold must be at least 99% pure (24K bars/coins). '+k+'K pieces carry 5% VAT.</p>':'');
+  }
+  [karat,rate,weight,unit,making,vattype].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});
+  calc();
+  document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+})();
+</script>
+</body>
+</html>

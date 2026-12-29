@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Car Loan Calculator — EMI, Flat vs Reducing Rate | MyWorkKits</title>
+<meta name="description" content="Free UAE car loan calculator. Monthly EMI with flat or reducing rate, minimum 20% down payment, 5-year maximum tenure and the 50% debt burden check.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/uae-car-loan-calculator.html">
+<meta property="og:title" content="UAE Car Loan Calculator — EMI, Flat vs Reducing Rate | MyWorkKits">
+<meta property="og:description" content="Calculate your UAE car loan EMI, compare flat vs reducing rates, and check the 20% down payment and 50% debt burden rules.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/uae-car-loan-calculator.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the minimum down payment for a car loan in the UAE?","acceptedAnswer":{"@type":"Answer","text":"20% of the car value. The Central Bank caps car loans at 80% of the vehicle value under Regulation No. 29/2011, for new and used cars. Some banks require more for older used cars."}},{"@type":"Question","name":"What is the maximum car loan tenure in the UAE?","acceptedAnswer":{"@type":"Answer","text":"60 months (5 years). No bank can stretch a UAE car loan beyond five years."}},{"@type":"Question","name":"What is the difference between flat and reducing rate?","acceptedAnswer":{"@type":"Answer","text":"A flat rate charges interest on the full original loan for the whole term; a reducing rate charges interest only on the outstanding balance. Over 5 years, a flat rate is roughly half the equivalent reducing rate \u2014 2.5% flat \u2248 4.73% reducing."}},{"@type":"Question","name":"What is the 50% debt burden ratio?","acceptedAnswer":{"@type":"Answer","text":"All your monthly loan and credit card repayments together cannot exceed 50% of your gross salary and regular income. Banks typically count 5% of each credit card limit as a monthly commitment."}},{"@type":"Question","name":"Does the EMI include insurance and fees?","acceptedAnswer":{"@type":"Answer","text":"No. Comprehensive insurance (usually required while the car is mortgaged to the bank), registration, and bank processing fees are extra."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input,select{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus,select:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+</style>
+
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › UAE Car Loan Calculator</div>
+<span class="ptag">Finance · UAE</span>
+<h1>UAE Car Loan Calculator — EMI, Flat vs Reducing Rate</h1>
+<p class="intro">Work out the monthly instalment on a UAE car loan and see what a quoted rate really costs. UAE banks often advertise a <strong>flat rate</strong>, which looks about half the equivalent reducing-balance rate — this calculator converts between the two so you can compare offers fairly. No sign-up, nothing is stored.</p>
+<div class="kpills"><span class="kp">uae car loan calculator</span><span class="kp">car loan emi dubai</span><span class="kp">flat rate vs reducing rate uae</span><span class="kp">20% down payment car loan uae</span></div>
+<section class="calc-box">
+<h2>Car loan calculator</h2>
+<div class="grid">
+<div><label for="price">Car price (AED)</label><input id="price" type="number" min="0" step="any" value="100000"></div>
+<div><label for="downpct">Down payment (%)</label><input id="downpct" type="number" min="0" max="100" step="any" value="20"><div class="hint">Central Bank minimum is 20% — banks finance at most 80%.</div></div>
+<div><label for="rate">Interest rate (% per year)</label><input id="rate" type="number" min="0" step="any" value="2.5"></div>
+<div><label for="ratetype">Rate type quoted</label><select id="ratetype"><option value="flat" selected>Flat rate</option><option value="reducing">Reducing balance rate</option></select><div class="hint">Dealer/bank ads usually quote flat.</div></div>
+<div><label for="years">Tenure (years)</label><input id="years" type="number" min="1" max="10" step="any" value="5"><div class="hint">Maximum 5 years (60 months) under Central Bank rules.</div></div>
+<div><label for="salary">Monthly gross salary (AED, optional)</label><input id="salary" type="number" min="0" step="any" placeholder="e.g. 12000"><div class="hint">For the 50% debt burden check.</div></div>
+<div><label for="otherdebt">Other monthly loan/card payments (AED, optional)</label><input id="otherdebt" type="number" min="0" step="any" placeholder="0"></div>
+</div>
+<div class="result" id="result" aria-live="polite"></div>
+</section>
+<h2 class="s">UAE car loan rules (Central Bank)</h2>
+<p>Under Central Bank of the UAE Regulation No. 29/2011, a car loan can cover at most <strong>80% of the car's value</strong> — so the minimum down payment is <strong>20%</strong>, for new and used cars alike. Repayment cannot exceed <strong>60 months (5 years)</strong>, the loan is secured by a mortgage over the car, and all your loan and card repayments together cannot exceed <strong>50% of gross salary and regular income</strong> (the debt burden ratio, DBR). Banks can be stricter than these limits, and some cap financing lower for older used cars.</p>
+<h3 class="s">Flat rate vs reducing rate — the trap</h3>
+<p>A <strong>flat rate</strong> charges interest on the original loan amount for every year, even after you have repaid most of it: total interest = loan × flat rate × years. A <strong>reducing-balance rate</strong> charges interest only on what you still owe. The same loan therefore has a flat rate roughly <strong>half</strong> its reducing rate — 2.5% flat over 5 years costs about the same as 4.73% reducing. Never compare one bank's flat quote against another's reducing quote; compare the monthly instalment and total cost, or convert both to reducing.</p>
+<h3 class="s">Worked example</h3>
+<p>AED 100,000 car, 20% down, 2.5% flat over 5 years. Loan = AED 80,000. Interest = 80,000 × 2.5% × 5 = AED 10,000. Instalment = 90,000 ÷ 60 = <strong>AED 1,500/month</strong>, equivalent to about <strong>4.73% reducing</strong>. Total cost of the car = 20,000 + 90,000 = AED 110,000, before insurance, registration and bank fees.</p>
+<h3 class="s">Quick reference — flat rate equivalents over 5 years</h3>
+<table class="ref"><tr><th>Flat rate</th><th>Equivalent reducing rate</th></tr>
+<tr><td>2.0%</td><td>≈ 3.82%</td></tr>
+<tr><td>2.5%</td><td>≈ 4.73%</td></tr>
+<tr><td>3.0%</td><td>≈ 5.64%</td></tr>
+<tr><td>3.5%</td><td>≈ 6.54%</td></tr>
+<tr><td>4.0%</td><td>≈ 7.42%</td></tr></table>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is the minimum down payment for a car loan in the UAE? <i>+</i></button><div class="faq-a"><p>20% of the car value. The Central Bank caps car loans at 80% of the vehicle value under Regulation No. 29/2011, for new and used cars. Some banks require more for older used cars.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is the maximum car loan tenure in the UAE? <i>+</i></button><div class="faq-a"><p>60 months (5 years). No bank can stretch a UAE car loan beyond five years.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is the difference between flat and reducing rate? <i>+</i></button><div class="faq-a"><p>A flat rate charges interest on the full original loan for the whole term; a reducing rate charges interest only on the outstanding balance. Over 5 years, a flat rate is roughly half the equivalent reducing rate — 2.5% flat ≈ 4.73% reducing.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is the 50% debt burden ratio? <i>+</i></button><div class="faq-a"><p>All your monthly loan and credit card repayments together cannot exceed 50% of your gross salary and regular income. Banks typically count 5% of each credit card limit as a monthly commitment.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Does the EMI include insurance and fees? <i>+</i></button><div class="faq-a"><p>No. Comprehensive insurance (usually required while the car is mortgaged to the bank), registration, and bank processing fees are extra.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/loan-emi-calculator.html" class="rc"><div class="rt">EMI calculator</div><div class="rd">Monthly loan payment</div></a>
+<a href="/uae-mortgage-calculator.html" class="rc"><div class="rt">UAE mortgage calculator</div><div class="rd">Home loan, LTV & DLD fees</div></a>
+<a href="/budget-planner.html" class="rc"><div class="rt">Budget planner</div><div class="rd">Plan budget, download PDF</div></a>
+<a href="/uae-salary-breakup-calculator.html" class="rc"><div class="rt">UAE salary breakup</div><div class="rd">Basic, HRA & allowances</div></a>
+</div>
+<p class="note">Estimate based on Central Bank of the UAE Regulation No. 29/2011. Bank offers, fees and eligibility vary. This is general information, not financial advice or a loan offer.</p>
+</main>
+<script>
+(function(){
+  var price=document.getElementById('price'),down=document.getElementById('downpct'),rate=document.getElementById('rate'),rtype=document.getElementById('ratetype'),years=document.getElementById('years'),salary=document.getElementById('salary'),other=document.getElementById('otherdebt'),out=document.getElementById('result');
+  function fmt(n){return 'AED '+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function emiRed(p,annual,n){var r=annual/1200;if(r===0)return p/n;var f=Math.pow(1+r,n);return p*r*f/(f-1);}
+  function calc(){
+    var pr=parseFloat(price.value),dp=parseFloat(down.value)||0,rt=parseFloat(rate.value)||0,y=parseFloat(years.value)||0;
+    if(!(pr>0)||!(y>0)){out.className='result';out.innerHTML='';return;}
+    var downAmt=pr*dp/100,loan=pr-downAmt,n=Math.round(y*12),emi,interest,equiv;
+    if(rtype.value==='flat'){interest=loan*rt/100*y;emi=(loan+interest)/n;
+      var lo=0,hi=50;for(var i=0;i<80;i++){var mid=(lo+hi)/2;if(emiRed(loan,mid,n)<emi)lo=mid;else hi=mid;}
+      equiv='Equivalent reducing rate ≈ '+((lo+hi)/2).toFixed(2)+'%';
+    }else{emi=emiRed(loan,rt,n);interest=emi*n-loan;
+      equiv='Equivalent flat rate ≈ '+(loan>0?(interest/loan/y*100):0).toFixed(2)+'%';
+    }
+    var sal=parseFloat(salary.value)||0,oth=parseFloat(other.value)||0,dbrHtml='';
+    if(sal>0){var dbr=(emi+oth)/sal*100;
+      dbrHtml='<tr><td>Debt burden ratio (incl. other payments)</td><td>'+dbr.toFixed(1)+'% of salary</td></tr>'+
+      (dbr>50?'<tr><td colspan="2" class="warn">Above the 50% Central Bank debt burden limit — a bank would normally decline or ask for a bigger down payment.</td></tr>':'<tr><td colspan="2">Within the 50% Central Bank debt burden limit.</td></tr>');
+    }
+    out.className='result show';
+    out.innerHTML='<div class="amt">'+fmt(emi)+'</div><p>per month for '+n+' months · '+equiv+'</p><table>'+
+      '<tr><td>Down payment</td><td>'+fmt(downAmt)+'</td></tr>'+
+      '<tr><td>Loan amount</td><td>'+fmt(loan)+'</td></tr>'+
+      '<tr><td>Total interest</td><td>'+fmt(interest)+'</td></tr>'+
+      '<tr><td>Total repayment</td><td>'+fmt(emi*n)+'</td></tr>'+
+      '<tr><td>Total cost of car (down + repayments)</td><td>'+fmt(downAmt+emi*n)+'</td></tr>'+dbrHtml+'</table>'+
+      (dp<20?'<p class="warn">Down payment below 20%: UAE banks cannot finance more than 80% of the car value.</p>':'')+
+      (y>5?'<p class="warn">Tenure above 5 years: UAE car loans are capped at 60 months.</p>':'');
+  }
+  [price,down,rate,rtype,years,salary,other].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});
+  calc();
+  document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+})();
+</script>
+</body>
+</html>

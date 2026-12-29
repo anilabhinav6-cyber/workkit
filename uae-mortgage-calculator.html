@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Mortgage Calculator — EMI, LTV & DLD Fees | MyWorkKits</title>
+<meta name="description" content="Free UAE mortgage calculator. Monthly payment, expat LTV limits (80% up to AED 5m), Dubai Land Department 4% transfer fee, mortgage registration and total upfront cost.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/uae-mortgage-calculator.html">
+<meta property="og:title" content="UAE Mortgage Calculator — EMI, LTV & DLD Fees | MyWorkKits">
+<meta property="og:description" content="Calculate your UAE home loan EMI, down payment under Central Bank LTV limits, DLD fees and total cash needed upfront.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/uae-mortgage-calculator.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much down payment does an expat need in Dubai?","acceptedAnswer":{"@type":"Answer","text":"For a first home of AED 5 million or less, at least 20% (80% maximum LTV). Above AED 5 million, at least 30%. Second or investment properties need at least 40% down."}},{"@type":"Question","name":"What is the DLD transfer fee?","acceptedAnswer":{"@type":"Answer","text":"4% of the property price, plus AED 580 admin fee. It is officially split 2% buyer and 2% seller, but buyers usually pay the full 4% in practice."}},{"@type":"Question","name":"How much is mortgage registration in Dubai?","acceptedAnswer":{"@type":"Answer","text":"0.25% of the loan amount plus about AED 290 in admin fees, paid to the Dubai Land Department."}},{"@type":"Question","name":"Can the fees be added to the mortgage?","acceptedAnswer":{"@type":"Answer","text":"No \u2014 purchase fees such as the DLD transfer fee and agency commission are paid in cash on top of your deposit, not financed by the loan."}},{"@type":"Question","name":"What is the maximum mortgage tenure in the UAE?","acceptedAnswer":{"@type":"Answer","text":"25 years under Central Bank mortgage regulations, subject also to age limits set by each bank."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input,select{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus,select:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+</style>
+
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › UAE Mortgage Calculator</div>
+<span class="ptag">Finance · UAE</span>
+<h1>UAE Mortgage Calculator — EMI, LTV & DLD Fees</h1>
+<p class="intro">Work out the monthly payment and — just as important — the <strong>cash you need upfront</strong> to buy a home in Dubai: down payment under Central Bank loan-to-value (LTV) limits, the Dubai Land Department (DLD) 4% transfer fee, and mortgage registration. Fees are paid on top of the deposit, not added to the loan. No sign-up, nothing is stored.</p>
+<div class="kpills"><span class="kp">uae mortgage calculator</span><span class="kp">dubai home loan emi</span><span class="kp">ltv expat 80% uae</span><span class="kp">dld transfer fee 4% calculator</span></div>
+<section class="calc-box">
+<h2>Mortgage calculator</h2>
+<div class="grid">
+<div><label for="price">Property price (AED)</label><input id="price" type="number" min="0" step="any" value="1500000"></div>
+<div><label for="buyer">Buyer type</label><select id="buyer"><option value="expat1" selected>Expat, first home</option><option value="national1">UAE national, first home</option><option value="expat2">Expat, second / investment</option><option value="national2">UAE national, second / investment</option></select></div>
+<div><label for="downpct">Down payment (%)</label><input id="downpct" type="number" min="0" max="100" step="any" value="20"><div class="hint">Minimum depends on buyer type and price — see LTV table below.</div></div>
+<div><label for="rate">Interest rate (% per year, reducing)</label><input id="rate" type="number" min="0" step="any" value="4.5"></div>
+<div><label for="years">Tenure (years)</label><input id="years" type="number" min="1" max="30" step="any" value="25"><div class="hint">Maximum mortgage term is 25 years.</div></div>
+</div>
+<div class="result" id="result" aria-live="polite"></div>
+</section>
+<h2 class="s">UAE mortgage LTV limits (Central Bank)</h2>
+<p>The Central Bank caps how much of a property's value a bank may lend. For a <strong>first home</strong>, an expatriate can borrow up to <strong>80%</strong> if the property is AED 5 million or less, and <strong>70%</strong> above AED 5 million; UAE nationals get 85% and 75%. Second and investment properties are capped lower (60% expat, 65% national), and off-plan purchases lower still. All monthly debt repayments together must stay within <strong>50% of income</strong>, the loan cannot exceed 7× annual income for expatriates (8× for nationals), and the maximum term is <strong>25 years</strong>.</p>
+<table class="ref"><tr><th>Buyer</th><th>First home ≤ AED 5m</th><th>First home &gt; AED 5m</th><th>Second / investment</th></tr>
+<tr><td>Expatriate</td><td>80% LTV (20% down)</td><td>70% LTV (30% down)</td><td>60% LTV</td></tr>
+<tr><td>UAE national</td><td>85% LTV (15% down)</td><td>75% LTV (25% down)</td><td>65% LTV</td></tr></table>
+<h3 class="s">Dubai buying fees (paid on top of the deposit)</h3>
+<p>Budget for the <strong>DLD transfer fee of 4%</strong> of the price (officially split 2% buyer / 2% seller, but in practice the buyer usually pays the full 4%) plus AED 580 admin, <strong>mortgage registration of 0.25%</strong> of the loan plus about AED 290, and a registration trustee fee of AED 4,200 including VAT (AED 2,100 below AED 500,000). Agency commission on resale (often 2% + VAT) and bank valuation/processing fees are extra and not included here. Other emirates set their own property fees.</p>
+<h3 class="s">Worked example</h3>
+<p>AED 1,500,000 first home, expat buyer, 20% down, 4.5% over 25 years. Loan = AED 1,200,000. Monthly payment = <strong>AED 6,669.99</strong>. Upfront cash: deposit AED 300,000 + DLD fee AED 60,580 + mortgage registration AED 3,290 + trustee fee AED 4,200 = <strong>AED 368,070</strong> before agency and bank fees.</p>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How much down payment does an expat need in Dubai? <i>+</i></button><div class="faq-a"><p>For a first home of AED 5 million or less, at least 20% (80% maximum LTV). Above AED 5 million, at least 30%. Second or investment properties need at least 40% down.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is the DLD transfer fee? <i>+</i></button><div class="faq-a"><p>4% of the property price, plus AED 580 admin fee. It is officially split 2% buyer and 2% seller, but buyers usually pay the full 4% in practice.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How much is mortgage registration in Dubai? <i>+</i></button><div class="faq-a"><p>0.25% of the loan amount plus about AED 290 in admin fees, paid to the Dubai Land Department.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Can the fees be added to the mortgage? <i>+</i></button><div class="faq-a"><p>No — purchase fees such as the DLD transfer fee and agency commission are paid in cash on top of your deposit, not financed by the loan.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is the maximum mortgage tenure in the UAE? <i>+</i></button><div class="faq-a"><p>25 years under Central Bank mortgage regulations, subject also to age limits set by each bank.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/uae-rent-cheque-calculator.html" class="rc"><div class="rt">UAE rent cheque calculator</div><div class="rd">Cheques, Ejari & move-in costs</div></a>
+<a href="/uae-car-loan-calculator.html" class="rc"><div class="rt">UAE car loan calculator</div><div class="rd">EMI, flat vs reducing rate</div></a>
+<a href="/loan-emi-calculator.html" class="rc"><div class="rt">EMI calculator</div><div class="rd">Monthly loan payment</div></a>
+<a href="/budget-planner.html" class="rc"><div class="rt">Budget planner</div><div class="rd">Plan budget, download PDF</div></a>
+</div>
+<p class="note">Estimate based on Central Bank of the UAE mortgage regulations (Circular 31/2013, as amended) and Dubai Land Department fees. Bank rates, eligibility and fees vary; other emirates differ. General information, not financial advice.</p>
+</main>
+<script>
+(function(){
+  var price=document.getElementById('price'),buyer=document.getElementById('buyer'),down=document.getElementById('downpct'),rate=document.getElementById('rate'),years=document.getElementById('years'),out=document.getElementById('result');
+  function fmt(n){return 'AED '+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function maxLtv(){var pr=parseFloat(price.value)||0,b=buyer.value;
+    if(b==='expat1')return pr<=5000000?80:70;
+    if(b==='national1')return pr<=5000000?85:75;
+    if(b==='expat2')return 60;
+    return 65;}
+  function calc(){
+    var pr=parseFloat(price.value),dp=parseFloat(down.value)||0,rt=parseFloat(rate.value)||0,y=parseFloat(years.value)||0;
+    if(!(pr>0)||!(y>0)){out.className='result';out.innerHTML='';return;}
+    var downAmt=pr*dp/100,loan=pr-downAmt,n=Math.round(y*12),r=rt/1200;
+    var emi=r===0?loan/n:loan*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);
+    var dld=pr*0.04+580,reg=loan*0.0025+290,trustee=pr>=500000?4200:2100;
+    var upfront=downAmt+dld+reg+trustee,ltv=maxLtv(),minDown=100-ltv;
+    out.className='result show';
+    out.innerHTML='<div class="amt">'+fmt(emi)+'</div><p>per month for '+n+' months</p><table>'+
+      '<tr><td>Down payment ('+dp+'%)</td><td>'+fmt(downAmt)+'</td></tr>'+
+      '<tr><td>Loan amount</td><td>'+fmt(loan)+'</td></tr>'+
+      '<tr><td>Total interest over term</td><td>'+fmt(emi*n-loan)+'</td></tr>'+
+      '<tr><td>DLD transfer fee (4% + AED 580)</td><td>'+fmt(dld)+'</td></tr>'+
+      '<tr><td>Mortgage registration (0.25% + AED 290)</td><td>'+fmt(reg)+'</td></tr>'+
+      '<tr><td>Registration trustee fee (incl. VAT)</td><td>'+fmt(trustee)+'</td></tr>'+
+      '<tr><td>Total cash needed upfront</td><td>'+fmt(upfront)+'</td></tr></table>'+
+      (dp<minDown?'<p class="warn">Down payment below the minimum: maximum LTV for this buyer/price is '+ltv+'%, so you need at least '+minDown+'% down.</p>':'<p>Within the Central Bank LTV limit (max '+ltv+'% for this buyer/price).</p>')+
+      (y>25?'<p class="warn">Tenure above 25 years: UAE mortgages are capped at 25 years.</p>':'');
+  }
+  [price,buyer,down,rate,years].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});
+  calc();
+  document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+})();
+</script>
+</body>
+</html>
