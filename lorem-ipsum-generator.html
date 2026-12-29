@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lorem Ipsum Generator — Placeholder Text | MyWorkKits</title>
+<meta name="description" content="Free lorem ipsum generator. Create placeholder paragraphs, sentences or words for designs, mockups and layouts, with one-click copy.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/lorem-ipsum-generator.html">
+<meta property="og:title" content="Lorem Ipsum Generator — Placeholder Text | MyWorkKits">
+<meta property="og:description" content="Free lorem ipsum generator. Create placeholder paragraphs, sentences or words for designs, mockups and layouts, with one-click copy.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/lorem-ipsum-generator.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why use lorem ipsum?", "acceptedAnswer": {"@type": "Answer", "text": "It fills layouts with realistic-looking text so design, spacing and typography can be reviewed before final copy exists."}}, {"@type": "Question", "name": "Can I generate a set number of words?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 choose words, sentences or paragraphs and set the count."}}, {"@type": "Question", "name": "Is the text free to use?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, lorem ipsum is public-domain placeholder text."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+
+select,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+textarea{min-height:110px;resize:vertical}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:9px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;margin-top:14px}
+.btn:hover{background:var(--acc-d)}
+.big{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › Lorem Ipsum Generator</div>
+<span class="ptag">Work · Text</span>
+<h1>Lorem Ipsum Generator — Placeholder Text</h1>
+<p class="intro">Generate classic lorem ipsum placeholder text for designs, wireframes and mockups — choose paragraphs, sentences or words and copy in one click.</p>
+<div class="kpills"><span class="kp">lorem ipsum generator</span><span class="kp">placeholder text</span><span class="kp">dummy text generator</span><span class="kp">lorem ipsum copy paste</span></div>
+<section class="calc-box"><h2>Generate placeholder text</h2><div class="grid">
+<div><label for="count">How many</label><input id="count" type="number" min="1" max="100" value="3"></div>
+<div><label for="unit">Unit</label><select id="unit"><option value="p">Paragraphs</option><option value="s">Sentences</option><option value="w">Words</option></select></div></div>
+<button class="btn" id="gen" type="button">Generate</button>
+<button class="btn" id="copy" type="button" style="background:var(--ink)">Copy text</button>
+<div style="margin-top:16px"><textarea id="text" readonly></textarea></div><div class="result" id="result" aria-live="polite"></div></section>
+<h2 class="s">What is lorem ipsum?</h2>
+<p>Lorem ipsum is scrambled Latin derived from Cicero's <em>De finibus bonorum et malorum</em> (45 BC), used by printers since the 1500s as placeholder text. Designers use it because its letter distribution looks like real prose, so layouts can be judged on typography and spacing without readers being distracted by actual content.</p>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Why use lorem ipsum? <i>+</i></button><div class="faq-a"><p>It fills layouts with realistic-looking text so design, spacing and typography can be reviewed before final copy exists.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Can I generate a set number of words? <i>+</i></button><div class="faq-a"><p>Yes — choose words, sentences or paragraphs and set the count.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Is the text free to use? <i>+</i></button><div class="faq-a"><p>Yes, lorem ipsum is public-domain placeholder text.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/word-counter.html" class="rc"><div class="rt">Word Counter</div><div class="rd">Words, chars, sentences</div></a>
+<a href="/case-converter.html" class="rc"><div class="rt">Case Converter</div><div class="rd">UPPER, lower, Title</div></a>
+<a href="/password-generator.html" class="rc"><div class="rt">Password Generator</div><div class="rd">Strong secure passwords</div></a>
+<a href="/qr-code-generator.html" class="rc"><div class="rt">QR Code Generator</div><div class="rd">URL, WiFi, WhatsApp & more</div></a>
+</div>
+<p class="note">Free tool by MyWorkKits. No sign-up, and your inputs never leave your browser.</p>
+</main>
+<script>
+(function(){var words=('lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis aute irure in reprehenderit voluptate velit esse cillum fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt culpa qui officia deserunt mollit anim id est laborum').split(' ');
+ function rnd(n){return Math.floor(Math.random()*n);}
+ function sentence(){var n=6+rnd(10),s=[];for(var i=0;i<n;i++)s.push(words[rnd(words.length)]);
+  s[0]=s[0].charAt(0).toUpperCase()+s[0].slice(1);return s.join(' ')+'.';}
+ function gen(){var c=Math.max(1,Math.min(100,parseInt(document.getElementById('count').value)||1)),u=document.getElementById('unit').value,out=[];
+  if(u==='w'){for(var i=0;i<c;i++)out.push(words[rnd(words.length)]);document.getElementById('text').value=out.join(' ');}
+  else if(u==='s'){for(var i=0;i<c;i++)out.push(sentence());document.getElementById('text').value=out.join(' ');}
+  else{for(var p=0;p<c;p++){var s=[];for(var i=0;i<4+rnd(4);i++)s.push(sentence());out.push(s.join(' '));}
+   document.getElementById('text').value=out.join('\n\n');}}
+ document.getElementById('gen').addEventListener('click',gen);
+ document.getElementById('copy').addEventListener('click',function(){var t=document.getElementById('text');t.select();
+  if(navigator.clipboard)navigator.clipboard.writeText(t.value);else document.execCommand('copy');});
+ gen();})();
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+</script>
+</body>
+</html>

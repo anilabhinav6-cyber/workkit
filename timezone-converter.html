@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Time Zone Converter — World City Times | MyWorkKits</title>
+<meta name="description" content="Free time zone converter. Convert a date and time between Dubai, India, London, New York and other world cities instantly, with daylight saving handled.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/timezone-converter.html">
+<meta property="og:title" content="Time Zone Converter — World City Times | MyWorkKits">
+<meta property="og:description" content="Free time zone converter. Convert a date and time between Dubai, India, London, New York and other world cities instantly, with daylight saving handled.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/timezone-converter.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the time difference between Dubai and India?", "acceptedAnswer": {"@type": "Answer", "text": "India is 1 hour 30 minutes ahead of Dubai, all year round."}}, {"@type": "Question", "name": "Does it handle daylight saving?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Conversion uses the IANA database for the specific date, so DST is applied correctly."}}, {"@type": "Question", "name": "Which cities are included?", "acceptedAnswer": {"@type": "Answer", "text": "Major business and expat hubs including Dubai, Mumbai, Karachi, Manila, London, New York, Singapore and Sydney."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+
+select,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+textarea{min-height:110px;resize:vertical}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:9px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;margin-top:14px}
+.btn:hover{background:var(--acc-d)}
+.big{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › Time Zone Converter</div>
+<span class="ptag">Lifestyle · Time</span>
+<h1>Time Zone Converter — World City Times</h1>
+<p class="intro">Convert any date and time between world cities — Dubai to India, London to New York — with daylight saving time handled automatically by your browser.</p>
+<div class="kpills"><span class="kp">time zone converter</span><span class="kp">world clock</span><span class="kp">dubai to india time</span><span class="kp">time difference calculator</span></div>
+<section class="calc-box"><h2>Convert time</h2><div class="grid">
+<div><label for="when">Date &amp; time</label><input id="when" type="datetime-local"></div>
+<div><label for="from">From</label><select id="from"></select></div>
+<div><label for="to">To</label><select id="to"></select></div></div><div class="result" id="result" aria-live="polite"></div></section>
+<h2 class="s">Scheduling across time zones</h2>
+<p>Remote teams and families spread across countries constantly convert meeting and call times. Enter the time in the sender's city and read it in yours — this tool uses your browser's IANA time-zone database, so daylight saving changes in places like London and New York are applied for the exact date you pick. Dubai (GST, UTC+4) and India (IST, UTC+5:30) never change clocks, so their difference is always 1 hour 30 minutes.</p>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is the time difference between Dubai and India? <i>+</i></button><div class="faq-a"><p>India is 1 hour 30 minutes ahead of Dubai, all year round.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Does it handle daylight saving? <i>+</i></button><div class="faq-a"><p>Yes. Conversion uses the IANA database for the specific date, so DST is applied correctly.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Which cities are included? <i>+</i></button><div class="faq-a"><p>Major business and expat hubs including Dubai, Mumbai, Karachi, Manila, London, New York, Singapore and Sydney.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/countdown-timer.html" class="rc"><div class="rt">Countdown Timer</div><div class="rd">Days until any event</div></a>
+<a href="/date-difference.html" class="rc"><div class="rt">Days Between Dates</div><div class="rd">Deadline counter</div></a>
+<a href="/currency-converter.html" class="rc"><div class="rt">Currency Converter</div><div class="rd">12 major currencies</div></a>
+<a href="/hours-worked.html" class="rc"><div class="rt">Hours Worked</div><div class="rd">Time in → out, minus break</div></a>
+</div>
+<p class="note">Free tool by MyWorkKits. No sign-up, and your inputs never leave your browser.</p>
+</main>
+<script>
+(function(){var zones=[['Asia/Dubai','Dubai (GST)'],['Asia/Kolkata','India (IST)'],['Asia/Karachi','Karachi (PKT)'],['Asia/Manila','Manila (PHT)'],['Asia/Dhaka','Dhaka (BST)'],['Asia/Riyadh','Riyadh (AST)'],['Europe/London','London'],['Europe/Paris','Paris / Berlin'],['America/New_York','New York'],['America/Chicago','Chicago'],['America/Los_Angeles','Los Angeles'],['Asia/Singapore','Singapore'],['Australia/Sydney','Sydney'],['UTC','UTC']];
+ var from=document.getElementById('from'),to=document.getElementById('to'),when=document.getElementById('when'),out=document.getElementById('result');
+ zones.forEach(function(z){from.add(new Option(z[1],z[0]));to.add(new Option(z[1],z[0]));});
+ from.value='Asia/Dubai';to.value='Asia/Kolkata';
+ var now=new Date();now.setMinutes(now.getMinutes()-now.getTimezoneOffset());
+ when.value=now.toISOString().slice(0,16);
+ function offsetMs(tz,date){var s=date.toLocaleString('en-US',{timeZone:tz});return new Date(s)-date;}
+ function calc(){if(!when.value){out.className='result';return;}
+  var naive=new Date(when.value);
+  var utc=new Date(naive.getTime()-offsetMs(from.value,naive));
+  var fmt=function(tz){return utc.toLocaleString('en-GB',{timeZone:tz,weekday:'short',day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true});};
+  out.className='result show';
+  out.innerHTML='<div class="big" style="font-size:26px">'+fmt(to.value)+'</div><table>'+
+   '<tr><td>'+from.options[from.selectedIndex].text+'</td><td>'+fmt(from.value)+'</td></tr>'+
+   '<tr><td>'+to.options[to.selectedIndex].text+'</td><td>'+fmt(to.value)+'</td></tr></table>';}
+ [when,from,to].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});calc();})();
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+</script>
+</body>
+</html>

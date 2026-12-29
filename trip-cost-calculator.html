@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trip Cost Calculator — Plan Your Travel Budget | MyWorkKits</title>
+<meta name="description" content="Free trip cost calculator. Estimate total travel budget from flights, hotel, food and activities, with per-person and per-day breakdowns.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/trip-cost-calculator.html">
+<meta property="og:title" content="Trip Cost Calculator — Plan Your Travel Budget | MyWorkKits">
+<meta property="og:description" content="Free trip cost calculator. Estimate total travel budget from flights, hotel, food and activities, with per-person and per-day breakdowns.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/trip-cost-calculator.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I budget per day for a trip?", "acceptedAnswer": {"@type": "Answer", "text": "It varies by destination: budget travellers often plan 150-300 per day all-in, mid-range 400-800. Use the per-day result to sanity-check your plan."}}, {"@type": "Question", "name": "Does it split cost per person?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the result shows total, per-person and per-day figures."}}, {"@type": "Question", "name": "What costs do people forget?", "acceptedAnswer": {"@type": "Answer", "text": "Airport transfers, baggage fees, travel insurance, tips, mobile data and shopping \u2014 add a 10% buffer."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+
+select,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+textarea{min-height:110px;resize:vertical}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:9px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;margin-top:14px}
+.btn:hover{background:var(--acc-d)}
+.big{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › Trip Cost Calculator</div>
+<span class="ptag">Lifestyle · Travel</span>
+<h1>Trip Cost Calculator — Plan Your Travel Budget</h1>
+<p class="intro">Estimate the full cost of a trip — transport, stay, food and activities — and see the total, per-person and per-day breakdown before you book.</p>
+<div class="kpills"><span class="kp">trip cost calculator</span><span class="kp">travel budget calculator</span><span class="kp">holiday cost estimator</span><span class="kp">vacation budget planner</span></div>
+<section class="calc-box"><h2>Estimate your trip</h2><div class="grid">
+<div><label for="days">Trip length (days)</label><input id="days" type="number" min="1" step="1" placeholder="e.g. 5"></div>
+<div><label for="people">Travellers</label><input id="people" type="number" min="1" step="1" value="2"></div>
+<div><label for="transport">Transport per person (flights etc.)</label><input id="transport" type="number" min="0" step="any" placeholder="e.g. 1200"></div>
+<div><label for="hotel">Hotel per night (total)</label><input id="hotel" type="number" min="0" step="any" placeholder="e.g. 350"></div>
+<div><label for="food">Food per person per day</label><input id="food" type="number" min="0" step="any" placeholder="e.g. 150"></div>
+<div><label for="act">Activities &amp; local transport per day (total)</label><input id="act" type="number" min="0" step="any" placeholder="e.g. 200"></div></div><div class="result" id="result" aria-live="polite"></div></section>
+<h2 class="s">Budgeting a trip realistically</h2>
+<p>Most trips cost more than the flight and hotel: food, local transport, tickets, tips and shopping typically add 30-50%. Break the budget into fixed costs (transport, hotel) and daily costs (food, activities) as this calculator does, then add a 10% buffer for surprises. Travelling off-season and booking stay with breakfast included are usually the two biggest savers.</p>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How much should I budget per day for a trip? <i>+</i></button><div class="faq-a"><p>It varies by destination: budget travellers often plan 150-300 per day all-in, mid-range 400-800. Use the per-day result to sanity-check your plan.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Does it split cost per person? <i>+</i></button><div class="faq-a"><p>Yes, the result shows total, per-person and per-day figures.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What costs do people forget? <i>+</i></button><div class="faq-a"><p>Airport transfers, baggage fees, travel insurance, tips, mobile data and shopping — add a 10% buffer.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/budget-planner.html" class="rc"><div class="rt">Budget Planner</div><div class="rd">Plan budget, download PDF</div></a>
+<a href="/currency-converter.html" class="rc"><div class="rt">Currency Converter</div><div class="rd">12 major currencies</div></a>
+<a href="/countdown-timer.html" class="rc"><div class="rt">Countdown Timer</div><div class="rd">Days until any event</div></a>
+<a href="/tip-calculator.html" class="rc"><div class="rt">Tip & Bill Splitter</div><div class="rd">Split any bill with tip</div></a>
+</div>
+<p class="note">Free tool by MyWorkKits. No sign-up, and your inputs never leave your browser.</p>
+</main>
+<script>
+(function(){var ids=['days','people','transport','hotel','food','act'].map(function(i){return document.getElementById(i);}),out=document.getElementById('result');
+ function v(i){return parseFloat(ids[i].value)||0;}
+ function f(n){return n.toLocaleString('en-US',{maximumFractionDigits:0});}
+ function calc(){var days=v(0),people=Math.max(1,v(1));
+  if(!(days>0)){out.className='result';return;}
+  var transport=v(2)*people,hotel=v(3)*Math.max(0,days-1),food=v(4)*people*days,act=v(5)*days;
+  var total=transport+hotel+food+act;
+  out.className='result show';
+  out.innerHTML='<div class="big">'+f(total)+'</div><table>'+
+   '<tr><td>Transport</td><td>'+f(transport)+'</td></tr>'+
+   '<tr><td>Hotel ('+Math.max(0,days-1)+' nights)</td><td>'+f(hotel)+'</td></tr>'+
+   '<tr><td>Food</td><td>'+f(food)+'</td></tr>'+
+   '<tr><td>Activities &amp; local transport</td><td>'+f(act)+'</td></tr>'+
+   '<tr><td>Per person</td><td>'+f(total/people)+'</td></tr>'+
+   '<tr><td>Per day</td><td>'+f(total/days)+'</td></tr>'+
+   '<tr><td>With 10% buffer</td><td>'+f(total*1.1)+'</td></tr></table>';}
+ ids.forEach(function(el){el.addEventListener('input',calc);});})();
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+</script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calorie Calculator — Daily Calorie Needs (TDEE) | MyWorkKits</title>
+<meta name="description" content="Free calorie calculator using the Mifflin-St Jeor equation. Find your BMR, daily calorie needs (TDEE), and calories for weight loss or gain.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/calorie-calculator.html">
+<meta property="og:title" content="Calorie Calculator — Daily Calorie Needs (TDEE) | MyWorkKits">
+<meta property="og:description" content="Free calorie calculator using the Mifflin-St Jeor equation. Find your BMR, daily calorie needs (TDEE), and calories for weight loss or gain.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/calorie-calculator.html">
+<meta name="twitter:card" content="summary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is TDEE?", "acceptedAnswer": {"@type": "Answer", "text": "Total daily energy expenditure \u2014 all calories you burn in a day including activity. Eating at TDEE maintains weight."}}, {"@type": "Question", "name": "How many calories to lose weight?", "acceptedAnswer": {"@type": "Answer", "text": "A deficit of about 500 kcal/day below TDEE loses roughly 0.5 kg per week."}}, {"@type": "Question", "name": "Which formula is used?", "acceptedAnswer": {"@type": "Answer", "text": "Mifflin-St Jeor: men 10\u00d7kg + 6.25\u00d7cm \u2212 5\u00d7age + 5; women the same minus 161 instead of plus 5."}}, {"@type": "Question", "name": "Is this medical advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a general estimate. Consult a doctor or dietitian for personalised guidance."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+
+select,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+textarea{min-height:110px;resize:vertical}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:9px;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer;margin-top:14px}
+.btn:hover{background:var(--acc-d)}
+.big{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › Calorie Calculator</div>
+<span class="ptag">Health · Nutrition</span>
+<h1>Calorie Calculator — Daily Calorie Needs</h1>
+<p class="intro">Find how many calories you burn per day (TDEE) based on age, sex, weight, height and activity level — plus targets for losing or gaining weight.</p>
+<div class="kpills"><span class="kp">calorie calculator</span><span class="kp">tdee calculator</span><span class="kp">daily calorie needs</span><span class="kp">bmr calculator</span></div>
+<section class="calc-box"><h2>Your daily calories</h2><div class="grid">
+<div><label for="sex">Sex</label><select id="sex"><option value="m">Male</option><option value="f">Female</option></select></div>
+<div><label for="age">Age (years)</label><input id="age" type="number" min="10" max="100" placeholder="e.g. 30"></div>
+<div><label for="wt">Weight (kg)</label><input id="wt" type="number" min="0" step="any" placeholder="e.g. 75"></div>
+<div><label for="ht">Height (cm)</label><input id="ht" type="number" min="0" step="any" placeholder="e.g. 175"></div>
+<div><label for="act">Activity level</label><select id="act">
+<option value="1.2">Sedentary (desk job, little exercise)</option>
+<option value="1.375">Light (1-3 workouts/week)</option>
+<option value="1.55" selected>Moderate (3-5 workouts/week)</option>
+<option value="1.725">Active (6-7 workouts/week)</option>
+<option value="1.9">Athlete (physical job + training)</option></select></div></div><div class="result" id="result" aria-live="polite"></div></section>
+<h2 class="s">How calorie needs are calculated</h2>
+<p>This calculator uses the <strong>Mifflin-St Jeor equation</strong>, the most accurate standard formula for basal metabolic rate (BMR) — the calories your body burns at rest. Multiplying BMR by an activity factor gives your total daily energy expenditure (TDEE): the calories that maintain your current weight.</p>
+<p>To lose about 0.5 kg per week, eat roughly 500 kcal below TDEE. To gain muscle steadily, eat 250-500 kcal above it with enough protein. Avoid going below 1,200 kcal (women) or 1,500 kcal (men) without medical advice.</p>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is TDEE? <i>+</i></button><div class="faq-a"><p>Total daily energy expenditure — all calories you burn in a day including activity. Eating at TDEE maintains weight.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How many calories to lose weight? <i>+</i></button><div class="faq-a"><p>A deficit of about 500 kcal/day below TDEE loses roughly 0.5 kg per week.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Which formula is used? <i>+</i></button><div class="faq-a"><p>Mifflin-St Jeor: men 10×kg + 6.25×cm − 5×age + 5; women the same minus 161 instead of plus 5.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Is this medical advice? <i>+</i></button><div class="faq-a"><p>No. It is a general estimate. Consult a doctor or dietitian for personalised guidance.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/bmi-calculator.html" class="rc"><div class="rt">BMI Calculator</div><div class="rd">Body mass index</div></a>
+<a href="/ideal-weight-calculator.html" class="rc"><div class="rt">Ideal Weight</div><div class="rd">Healthy weight range</div></a>
+<a href="/water-intake-calculator.html" class="rc"><div class="rt">Water Intake</div><div class="rd">Daily hydration goal</div></a>
+<a href="/sleep-calculator.html" class="rc"><div class="rt">Sleep Calculator</div><div class="rd">Best bedtime & wake-up</div></a>
+</div>
+<p class="note">Free tool by MyWorkKits. No sign-up, and your inputs never leave your browser.</p>
+</main>
+<script>
+(function(){var ids=['sex','age','wt','ht','act'].map(function(i){return document.getElementById(i);}),out=document.getElementById('result');
+ function calc(){var sex=ids[0].value,age=parseFloat(ids[1].value),wt=parseFloat(ids[2].value),ht=parseFloat(ids[3].value),act=parseFloat(ids[4].value);
+  if(!(age>0)||!(wt>0)||!(ht>0)){out.className='result';return;}
+  var bmr=10*wt+6.25*ht-5*age+(sex==='m'?5:-161),tdee=bmr*act;
+  function f(n){return Math.round(n).toLocaleString()+' kcal';}
+  out.className='result show';
+  out.innerHTML='<div class="big">'+f(tdee)+' / day</div><table>'+
+   '<tr><td>BMR (at rest)</td><td>'+f(bmr)+'</td></tr>'+
+   '<tr><td>Maintain weight</td><td>'+f(tdee)+'</td></tr>'+
+   '<tr><td>Lose ~0.5 kg/week</td><td>'+f(tdee-500)+'</td></tr>'+
+   '<tr><td>Lose ~0.25 kg/week</td><td>'+f(tdee-250)+'</td></tr>'+
+   '<tr><td>Gain ~0.25 kg/week</td><td>'+f(tdee+250)+'</td></tr></table>';}
+ ids.forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});})();
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+</script>
+</body>
+</html>

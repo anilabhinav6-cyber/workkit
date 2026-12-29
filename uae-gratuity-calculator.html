@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Gratuity Calculator — End of Service Benefits | MyWorkKits</title>
+<meta name="description" content="Free UAE gratuity calculator. Calculate end-of-service benefits under UAE Labour Law: 21 days basic salary per year for the first 5 years, 30 days after, capped at two years salary.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/uae-gratuity-calculator.html">
+<meta property="og:title" content="UAE Gratuity Calculator — End of Service Benefits | MyWorkKits">
+<meta property="og:description" content="Calculate your UAE end-of-service gratuity instantly: 21 days basic salary per year for the first 5 years, 30 days per year after that.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/uae-gratuity-calculator.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is gratuity calculated in the UAE?","acceptedAnswer":{"@type":"Answer","text":"Under Article 51 of Federal Decree-Law No. 33 of 2021, gratuity is 21 days of basic salary for each of the first five years of service and 30 days for each year after that, pro rata for part years, capped at two years salary. Daily basic salary is monthly basic salary divided by 30."}},{"@type":"Question","name":"Am I eligible for gratuity if I resign?","acceptedAnswer":{"@type":"Answer","text":"Yes. Since February 2022 the same formula applies whether you resign or your employer ends the contract, provided you completed at least one year of continuous service."}},{"@type":"Question","name":"What if I worked less than one year?","acceptedAnswer":{"@type":"Answer","text":"No gratuity is due if continuous service is less than one year."}},{"@type":"Question","name":"Is gratuity calculated on basic or total salary?","acceptedAnswer":{"@type":"Answer","text":"Gratuity is calculated on the last basic salary only, excluding allowances such as housing and transport."}},{"@type":"Question","name":"When must the employer pay gratuity?","acceptedAnswer":{"@type":"Answer","text":"Employers must settle end-of-service entitlements within 14 days of the contract ending."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › UAE Gratuity Calculator</div>
+<span class="ptag">Finance · UAE</span>
+<h1>UAE Gratuity Calculator — End of Service Benefits</h1>
+<p class="intro">Calculate your end-of-service gratuity under UAE Labour Law (Federal Decree-Law No. 33 of 2021, Article 51). Enter your last basic salary and length of service — no sign-up, nothing is stored.</p>
+<div class="kpills"><span class="kp">uae gratuity calculator</span><span class="kp">end of service calculator dubai</span><span class="kp">gratuity calculation uae labour law</span><span class="kp">21 days 30 days gratuity</span></div>
+
+<section class="calc-box">
+<h2>Gratuity calculator</h2>
+<div class="grid">
+<div><label for="basic">Last monthly basic salary (AED)</label><input id="basic" type="number" min="0" step="any" placeholder="e.g. 8000"><div class="hint">Basic salary only — exclude housing, transport and other allowances.</div></div>
+<div><label for="years">Years of service</label><input id="years" type="number" min="0" step="1" placeholder="e.g. 3"></div>
+<div><label for="months">Extra months</label><input id="months" type="number" min="0" max="11" step="1" placeholder="0"></div>
+<div><label for="days">Extra days</label><input id="days" type="number" min="0" max="30" step="1" placeholder="0"></div>
+</div>
+<div class="result" id="result" aria-live="polite"></div>
+</section>
+
+<h2 class="s">How UAE gratuity is calculated</h2>
+<p>Under Article 51 of Federal Decree-Law No. 33 of 2021, a private-sector employee who completes at least <strong>one year of continuous service</strong> is entitled to end-of-service gratuity based on the <strong>last basic salary</strong>:</p>
+<p><strong>Gratuity = (monthly basic salary ÷ 30) × (21 days × each of the first 5 years + 30 days × each year after that)</strong>, pro rata for part years, and capped at <strong>two years' salary</strong>.</p>
+<h3 class="s">Worked example</h3>
+<p>Basic salary AED 8,000, service 3 years 6 months. Daily basic wage = 8,000 ÷ 30 = AED 266.67. Gratuity days = 21 × 3.5 = 73.5 days. Gratuity = 266.67 × 73.5 = <strong>AED 19,600</strong>.</p>
+<h3 class="s">Quick reference — gratuity per AED 10,000 basic salary</h3>
+<table class="ref"><tr><th>Years of service</th><th>Gratuity days</th><th>Amount</th></tr>
+<tr><td>1</td><td>21</td><td>AED 7,000</td></tr>
+<tr><td>3</td><td>63</td><td>AED 21,000</td></tr>
+<tr><td>5</td><td>105</td><td>AED 35,000</td></tr>
+<tr><td>10</td><td>255</td><td>AED 85,000</td></tr>
+<tr><td>20</td><td>555</td><td>AED 185,000</td></tr>
+<tr><td>26+</td><td>720 (cap)</td><td>AED 240,000</td></tr></table>
+<p>Key rules: no gratuity under one year of service; the same formula applies whether you resign or your employer ends the contract; unpaid absence days do not count as service; and the employer must settle entitlements within 14 days of the contract ending. DIFC and ADGM have their own employment rules, and UAE nationals are covered by pension schemes instead — this calculator is for mainland/most free-zone private-sector employees and is an estimate, not legal advice.</p>
+
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How is gratuity calculated in the UAE? <i>+</i></button><div class="faq-a"><p>21 days of basic salary for each of the first five years and 30 days for each year after that, pro rata for part years, capped at two years' salary. Daily basic salary is monthly basic salary divided by 30.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Am I eligible for gratuity if I resign? <i>+</i></button><div class="faq-a"><p>Yes. Since February 2022 the same formula applies whether you resign or your employer ends the contract, provided you completed at least one year of continuous service.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What if I worked less than one year? <i>+</i></button><div class="faq-a"><p>No gratuity is due if continuous service is less than one year.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Is gratuity calculated on basic or total salary? <i>+</i></button><div class="faq-a"><p>On the last basic salary only, excluding allowances such as housing and transport.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">When must the employer pay gratuity? <i>+</i></button><div class="faq-a"><p>Within 14 days of the contract ending.</p></div></div>
+</div>
+
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/salary-calculator.html" class="rc"><div class="rt">Salary calculator</div><div class="rd">Monthly → daily &amp; hourly rate</div></a>
+<a href="/vat-calculator.html" class="rc"><div class="rt">VAT calculator UAE</div><div class="rd">Add or remove 5% VAT</div></a>
+<a href="/loan-emi-calculator.html" class="rc"><div class="rt">EMI calculator</div><div class="rd">Monthly loan payment</div></a>
+<a href="/budget-planner.html" class="rc"><div class="rt">Budget planner</div><div class="rd">Plan budget, download PDF</div></a>
+</div>
+<p class="note">Estimate based on Federal Decree-Law No. 33 of 2021, Article 51. Your contract, free-zone rules (DIFC/ADGM), unpaid leave and deductions can change the final settlement. This is general information, not legal advice.</p>
+</main>
+<script>
+(function(){
+  var basic=document.getElementById('basic'),years=document.getElementById('years'),months=document.getElementById('months'),days=document.getElementById('days'),out=document.getElementById('result');
+  function fmt(n){return 'AED '+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function calc(){
+    var b=parseFloat(basic.value),y=parseFloat(years.value)||0,m=parseFloat(months.value)||0,d=parseFloat(days.value)||0;
+    if(!(b>0)){out.className='result';out.innerHTML='';return;}
+    var service=y+m/12+d/365;
+    if(service<1){out.className='result show';out.innerHTML='<div class="amt">AED 0.00</div><p class="warn">Less than one year of continuous service — no gratuity is due under Article 51.</p>';return;}
+    var daily=b/30;
+    var first=Math.min(service,5),after=Math.max(service-5,0);
+    var gdays=21*first+30*after;
+    var raw=daily*gdays,cap=24*b,total=Math.min(raw,cap);
+    out.className='result show';
+    out.innerHTML='<div class="amt">'+fmt(total)+'</div><table>'+
+      '<tr><td>Daily basic wage</td><td>'+fmt(daily)+'</td></tr>'+
+      '<tr><td>Service counted</td><td>'+service.toFixed(2)+' years</td></tr>'+
+      '<tr><td>Gratuity days (21 × '+first.toFixed(2)+' + 30 × '+after.toFixed(2)+')</td><td>'+gdays.toFixed(1)+' days</td></tr>'+
+      '<tr><td>Before cap</td><td>'+fmt(raw)+'</td></tr>'+
+      '<tr><td>Two-year cap</td><td>'+fmt(cap)+(raw>cap?' (applied)':'')+'</td></tr></table>';
+  }
+  [basic,years,months,days].forEach(function(el){el.addEventListener('input',calc);});
+  document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+})();
+</script>
+</body>
+</html>
