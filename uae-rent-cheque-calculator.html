@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Rent Cheque Calculator — Dubai Move-In Costs & Ejari | MyWorkKits</title>
+<meta name="description" content="Free Dubai/UAE rent cheque calculator: split annual rent into 1, 2, 4, 6 or 12 cheques and estimate upfront move-in costs — security deposit, agency commission, Ejari fee and DEWA deposit.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/uae-rent-cheque-calculator.html">
+<meta property="og:title" content="UAE Rent Cheque Calculator — Dubai Move-In Costs & Ejari | MyWorkKits">
+<meta property="og:description" content="Split your annual rent into cheques and see the full upfront move-in cost: deposit, agency fee, Ejari and DEWA.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/uae-rent-cheque-calculator.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much is the Ejari fee in Dubai?", "acceptedAnswer": {"@type": "Answer", "text": "AED 177.75 when registering online through Dubai Land Department channels, or AED 220 at a Real Estate Services Trustee Centre."}}, {"@type": "Question", "name": "How much security deposit do landlords ask in Dubai?", "acceptedAnswer": {"@type": "Answer", "text": "Typically 5% of annual rent for unfurnished homes and 10% for furnished, as market practice. It is refundable less damage or unpaid dues."}}, {"@type": "Question", "name": "What is the agency commission for renting in Dubai?", "acceptedAnswer": {"@type": "Answer", "text": "Brokers may charge up to 5% of the annual rent, plus 5% VAT on the commission."}}, {"@type": "Question", "name": "Is 1 cheque cheaper than 4 or 12 cheques?", "acceptedAnswer": {"@type": "Answer", "text": "Often yes \u2014 landlords frequently quote a lower annual rent for fewer cheques. Compare the total annual rent for each option, and weigh it against keeping cash available."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input,select{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus,select:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › UAE Rent Cheque Calculator</div>
+<span class="ptag">Finance · UAE</span>
+<h1>UAE Rent Cheque Calculator — Dubai Move-In Costs</h1>
+<p class="intro">See what each rent cheque will be and the true cash you need upfront to rent in Dubai: first cheque, security deposit, agency commission, Ejari registration and DEWA deposit. No sign-up, nothing is stored.</p>
+<div class="kpills"><span class="kp">rent cheque calculator dubai</span><span class="kp">ejari fee calculator</span><span class="kp">dubai move in costs</span><span class="kp">4 cheques rent calculator uae</span></div>
+<section class="calc-box"><h2>Rent cheque & move-in calculator</h2><div class="grid">
+<div><label for="rent">Annual rent (AED)</label><input id="rent" type="number" min="0" step="any" placeholder="e.g. 72000"></div>
+<div><label for="cheques">Number of cheques</label><select id="cheques"><option>1</option><option>2</option><option selected>4</option><option>6</option><option>12</option></select></div>
+<div><label for="furnished">Furnished?</label><select id="furnished"><option value="0" selected>Unfurnished — 5% deposit</option><option value="1">Furnished — 10% deposit</option></select></div>
+<div><label for="type">Property type (DEWA deposit)</label><select id="type"><option value="2000" selected>Apartment — AED 2,000</option><option value="4000">Villa — AED 4,000</option></select></div>
+<div><label for="agency">Agency commission</label><select id="agency"><option value="1" selected>Through an agent — 5% + VAT</option><option value="0">Direct from landlord — none</option></select></div>
+</div><div class="result" id="result" aria-live="polite"></div></section>
+<h2 class="s">What renting in Dubai really costs upfront</h2>
+<p>Rent in the UAE is usually quoted per year and paid in post-dated cheques — commonly 1, 2, 4, 6 or 12. Fewer cheques often means a lower annual rent, so compare the yearly total, not just the cheque size.</p>
+<table class="ref"><tr><th>Cost</th><th>Typical amount</th><th>Refundable?</th></tr>
+<tr><td>Security deposit</td><td>5% of annual rent unfurnished, 10% furnished (market practice)</td><td>Yes, less damage/dues</td></tr>
+<tr><td>Agency commission</td><td>Up to 5% of annual rent + 5% VAT</td><td>No</td></tr>
+<tr><td>Ejari registration (Dubai)</td><td>AED 177.75 online, AED 220 at a trustee centre (Dubai Land Department)</td><td>No</td></tr>
+<tr><td>DEWA security deposit</td><td>AED 2,000 apartment, AED 4,000 villa</td><td>Yes, on account closure</td></tr>
+<tr><td>Housing fee (Dubai)</td><td>5% of annual rent, split across monthly DEWA bills</td><td>No — not upfront</td></tr></table>
+<h3 class="s">Worked example</h3>
+<p>Annual rent AED 72,000 in 4 cheques, unfurnished apartment through an agent. Each cheque = <strong>AED 18,000</strong>. Upfront on signing: first cheque 18,000 + deposit 3,600 + agency 3,600 + VAT 180 + Ejari 177.75 + DEWA deposit 2,000 = <strong>AED 27,557.75</strong>, before the small DEWA activation charge.</p>
+<p>Fees and registration systems vary by emirate — Ejari is Dubai's system; Sharjah, Abu Dhabi and others have their own tenancy registration and utility deposits. Always confirm figures in your tenancy contract before signing.</p>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How much is the Ejari fee in Dubai? <i>+</i></button><div class="faq-a"><p>AED 177.75 when registering online through Dubai Land Department channels, or AED 220 at a Real Estate Services Trustee Centre.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How much security deposit do landlords ask in Dubai? <i>+</i></button><div class="faq-a"><p>Typically 5% of annual rent for unfurnished homes and 10% for furnished, as market practice. It is refundable less damage or unpaid dues.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is the agency commission for renting in Dubai? <i>+</i></button><div class="faq-a"><p>Brokers may charge up to 5% of the annual rent, plus 5% VAT on the commission.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Is 1 cheque cheaper than 4 or 12 cheques? <i>+</i></button><div class="faq-a"><p>Often yes — landlords frequently quote a lower annual rent for fewer cheques. Compare the total annual rent for each option, and weigh it against keeping cash available.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/uae-gratuity-calculator.html" class="rc"><div class="rt">UAE gratuity calculator</div><div class="rd">End of service benefits</div></a>
+<a href="/salary-calculator.html" class="rc"><div class="rt">Salary calculator</div><div class="rd">Monthly → daily & hourly rate</div></a>
+<a href="/vat-calculator.html" class="rc"><div class="rt">VAT calculator UAE</div><div class="rd">Add or remove 5% VAT</div></a>
+<a href="/budget-planner.html" class="rc"><div class="rt">Budget planner</div><div class="rd">Plan budget, download PDF</div></a>
+</div>
+<p class="note">Estimates using Dubai Land Department Ejari fees, DEWA deposits and common market practice for deposits/commission. Fees vary by emirate and change over time — confirm in your tenancy contract. General information, not financial advice.</p>
+</main>
+<script>
+(function(){var r=document.getElementById('rent'),c=document.getElementById('cheques'),f=document.getElementById('furnished'),t=document.getElementById('type'),ag=document.getElementById('agency'),out=document.getElementById('result');
+function fmt(n){return 'AED '+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function calc(){var rent=parseFloat(r.value);if(!(rent>0)){out.className='result';out.innerHTML='';return;}
+var n=parseInt(c.value,10),cheque=rent/n,deposit=rent*(f.value==='1'?0.10:0.05),agency=ag.value==='1'?rent*0.05:0,vat=agency*0.05,ejari=177.75,dewa=parseFloat(t.value);
+var upfront=cheque+deposit+agency+vat+ejari+dewa;
+out.className='result show';out.innerHTML='<div class="amt">'+fmt(cheque)+'</div><p>Per cheque — '+n+' cheque'+(n>1?'s':'')+' a year</p><table><tr><td>First cheque (upfront)</td><td>'+fmt(cheque)+'</td></tr><tr><td>Security deposit (refundable)</td><td>'+fmt(deposit)+'</td></tr><tr><td>Agency commission + VAT</td><td>'+fmt(agency+vat)+'</td></tr><tr><td>Ejari registration (online)</td><td>'+fmt(ejari)+'</td></tr><tr><td>DEWA deposit (refundable)</td><td>'+fmt(dewa)+'</td></tr><tr><td><strong>Total cash upfront</strong></td><td><strong>'+fmt(upfront)+'</strong></td></tr><tr><td>Housing fee, added monthly to DEWA bill (Dubai)</td><td>'+fmt(rent*0.05/12)+'/month</td></tr></table>';}
+[r,c,f,t,ag].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});})();
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+</script>
+</body>
+</html>

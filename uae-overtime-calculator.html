@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Overtime Calculator — 25% & 50% Rates | MyWorkKits</title>
+<meta name="description" content="Free UAE overtime calculator: normal overtime at basic hourly wage +25%, night overtime (10pm–4am) +50%, rest day and public holiday rules under Article 19 of UAE Labour Law.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/uae-overtime-calculator.html">
+<meta property="og:title" content="UAE Overtime Calculator — 25% & 50% Rates | MyWorkKits">
+<meta property="og:description" content="Calculate UAE overtime pay: +25% normal, +50% at night, rest day and public holiday rules.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/uae-overtime-calculator.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is overtime calculated in the UAE?", "acceptedAnswer": {"@type": "Answer", "text": "Hourly basic wage is monthly basic salary divided by 30, then by 8. Normal overtime pays that rate plus at least 25%; overtime between 10pm and 4am pays plus at least 50% (Article 19, Federal Decree-Law No. 33 of 2021)."}}, {"@type": "Question", "name": "Is overtime based on basic or total salary?", "acceptedAnswer": {"@type": "Answer", "text": "Basic salary only, excluding allowances, unless your contract says otherwise."}}, {"@type": "Question", "name": "What do I get for working on my rest day or a public holiday?", "acceptedAnswer": {"@type": "Answer", "text": "Either another day off, or the day's wage plus at least 50% of the basic wage for that day (Articles 19(4) and 28(2))."}}, {"@type": "Question", "name": "How many overtime hours are allowed?", "acceptedAnswer": {"@type": "Answer", "text": "Generally no more than 2 hours a day, with total hours capped at 144 in any 3 weeks, subject to the Executive Regulations."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input,select{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus,select:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › UAE Overtime Calculator</div>
+<span class="ptag">Work · UAE</span>
+<h1>UAE Overtime Calculator — 25% & 50% Rates</h1>
+<p class="intro">Calculate overtime pay under UAE Labour Law (Federal Decree-Law No. 33 of 2021, Article 19). Overtime is based on your basic salary only. No sign-up, nothing is stored.</p>
+<div class="kpills"><span class="kp">overtime calculator uae</span><span class="kp">overtime calculation dubai labour law</span><span class="kp">night overtime 50 percent uae</span><span class="kp">basic salary overtime rate</span></div>
+<section class="calc-box"><h2>Overtime calculator</h2><div class="grid">
+<div><label for="basic">Monthly basic salary (AED)</label><input id="basic" type="number" min="0" step="any" placeholder="e.g. 4800"><div class="hint">Basic only — allowances excluded.</div></div>
+<div><label for="allow">Monthly allowances (AED, optional)</label><input id="allow" type="number" min="0" step="any" placeholder="0"><div class="hint">Used only for rest-day/holiday day wage.</div></div>
+<div><label for="hours">Overtime hours</label><input id="hours" type="number" min="0" step="any" placeholder="e.g. 10"></div>
+<div><label for="type">Type of overtime</label><select id="type">
+<option value="1.25">Normal overtime — basic +25%</option>
+<option value="1.5">Night overtime 10pm–4am — basic +50%</option>
+<option value="rest">Rest day worked (no day off given)</option>
+<option value="holiday">Public holiday worked (no day off given)</option>
+</select></div>
+</div><div class="result" id="result" aria-live="polite"></div></section>
+<h2 class="s">How overtime is calculated in the UAE</h2>
+<p>Normal working hours are capped at 8 hours a day or 48 hours a week (Article 17). Overtime is limited to 2 hours a day in most cases and is paid on the <strong>basic wage</strong> (Article 19):</p>
+<p><strong>Hourly basic wage = monthly basic salary ÷ 30 ÷ 8</strong></p>
+<table class="ref"><tr><th>When</th><th>Minimum pay</th><th>Law</th></tr>
+<tr><td>Normal overtime</td><td>Hourly basic wage + 25% (×1.25)</td><td>Article 19(2)</td></tr>
+<tr><td>Overtime between 10pm and 4am</td><td>Hourly basic wage + 50% (×1.50); shift workers excluded</td><td>Article 19(3)</td></tr>
+<tr><td>Weekly rest day worked</td><td>Another day off, or the day's wage + 50% of basic wage for the day</td><td>Article 19(4)</td></tr>
+<tr><td>Public holiday worked</td><td>Another day off, or the day's wage + 50% of basic wage for the day</td><td>Article 28(2)</td></tr></table>
+<h3 class="s">Worked example</h3>
+<p>Basic salary AED 4,800. Hourly basic wage = 4,800 ÷ 30 ÷ 8 = AED 20. Ten hours of normal overtime = 10 × 20 × 1.25 = <strong>AED 250</strong>. The same 10 hours between 10pm and 4am = 10 × 20 × 1.50 = <strong>AED 300</strong>.</p>
+<p>For rest-day and public-holiday work this calculator values each hour at (full daily wage + 50% of daily basic wage) ÷ 8, assuming no replacement day off is given. Your contract may pay more than these legal minimums — the law sets a floor, not a ceiling.</p>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How is overtime calculated in the UAE? <i>+</i></button><div class="faq-a"><p>Hourly basic wage is monthly basic salary divided by 30, then by 8. Normal overtime pays that rate plus at least 25%; overtime between 10pm and 4am pays plus at least 50% (Article 19, Federal Decree-Law No. 33 of 2021).</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Is overtime based on basic or total salary? <i>+</i></button><div class="faq-a"><p>Basic salary only, excluding allowances, unless your contract says otherwise.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What do I get for working on my rest day or a public holiday? <i>+</i></button><div class="faq-a"><p>Either another day off, or the day's wage plus at least 50% of the basic wage for that day (Articles 19(4) and 28(2)).</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How many overtime hours are allowed? <i>+</i></button><div class="faq-a"><p>Generally no more than 2 hours a day, with total hours capped at 144 in any 3 weeks, subject to the Executive Regulations.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/uae-gratuity-calculator.html" class="rc"><div class="rt">UAE gratuity calculator</div><div class="rd">End of service benefits</div></a>
+<a href="/uae-leave-salary-calculator.html" class="rc"><div class="rt">UAE leave salary calculator</div><div class="rd">Annual leave & encashment</div></a>
+<a href="/hours-worked.html" class="rc"><div class="rt">Hours worked calculator</div><div class="rd">Time in → out, minus break</div></a>
+<a href="/salary-calculator.html" class="rc"><div class="rt">Salary calculator</div><div class="rd">Monthly → daily & hourly rate</div></a>
+</div>
+<p class="note">Estimate based on Federal Decree-Law No. 33 of 2021, Articles 17, 19 and 28. Contract terms and free-zone rules (DIFC/ADGM) can differ. General information, not legal advice.</p>
+</main>
+<script>
+(function(){var b=document.getElementById('basic'),a=document.getElementById('allow'),h=document.getElementById('hours'),t=document.getElementById('type'),out=document.getElementById('result');
+function fmt(n){return 'AED '+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function calc(){var basic=parseFloat(b.value),allow=parseFloat(a.value)||0,hours=parseFloat(h.value);
+if(!(basic>0)||!(hours>=0)||h.value===''){out.className='result';out.innerHTML='';return;}
+var hourly=basic/30/8,rate,label;
+if(t.value==='rest'||t.value==='holiday'){rate=((basic+allow)/30+0.5*basic/30)/8;label=(t.value==='rest'?'Rest day':'Public holiday')+' rate per hour (day wage + 50% basic, ÷ 8)';}
+else{rate=hourly*parseFloat(t.value);label='Overtime rate per hour (×'+t.value+')';}
+out.className='result show';out.innerHTML='<div class="amt">'+fmt(rate*hours)+'</div><p>Overtime pay for '+hours+' hours</p><table><tr><td>Hourly basic wage</td><td>'+fmt(hourly)+'</td></tr><tr><td>'+label+'</td><td>'+fmt(rate)+'</td></tr></table>';}
+[b,a,h,t].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});})();
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+</script>
+</body>
+</html>

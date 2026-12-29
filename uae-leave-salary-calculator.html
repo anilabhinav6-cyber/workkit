@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Leave Salary Calculator — Annual Leave Encashment | MyWorkKits</title>
+<meta name="description" content="Free UAE leave salary calculator. Annual leave taken is paid at full wage; unused leave encashed on exit is paid on basic salary only (basic ÷ 30 × days), per Article 29 of UAE Labour Law.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/uae-leave-salary-calculator.html">
+<meta property="og:title" content="UAE Leave Salary Calculator — Annual Leave Encashment | MyWorkKits">
+<meta property="og:description" content="Calculate UAE leave salary and unused-leave encashment: full wage for leave taken, basic salary only for encashment on exit.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/uae-leave-salary-calculator.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is leave salary calculated in the UAE?", "acceptedAnswer": {"@type": "Answer", "text": "Leave taken is paid at full wage (basic plus allowances) divided by 30, multiplied by the leave days. Unused leave encashed when employment ends is basic salary divided by 30, multiplied by unused days, under Article 29 of Federal Decree-Law No. 33 of 2021."}}, {"@type": "Question", "name": "How many days of annual leave do I get in the UAE?", "acceptedAnswer": {"@type": "Answer", "text": "At least 30 calendar days per year after one year of service, and 2 days per month when service is more than six months and less than one year."}}, {"@type": "Question", "name": "Is unused leave paid on basic or total salary?", "acceptedAnswer": {"@type": "Answer", "text": "On basic salary only when employment ends. Leave you actually take is paid at full wage including allowances."}}, {"@type": "Question", "name": "When is unused leave paid out?", "acceptedAnswer": {"@type": "Answer", "text": "With your final settlement, within 14 days of the contract ending."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input,select{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus,select:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › UAE Leave Salary Calculator</div>
+<span class="ptag">Finance · UAE</span>
+<h1>UAE Leave Salary Calculator — Annual Leave & Encashment</h1>
+<p class="intro">Work out your annual leave pay and the cash value of unused leave days under UAE Labour Law (Federal Decree-Law No. 33 of 2021, Article 29). No sign-up, nothing is stored.</p>
+<div class="kpills"><span class="kp">uae leave salary calculator</span><span class="kp">annual leave encashment uae</span><span class="kp">unused leave payout dubai</span><span class="kp">leave salary calculation uae</span></div>
+<section class="calc-box"><h2>Leave salary calculator</h2><div class="grid">
+<div><label for="basic">Monthly basic salary (AED)</label><input id="basic" type="number" min="0" step="any" placeholder="e.g. 8000"></div>
+<div><label for="allow">Monthly allowances (AED)</label><input id="allow" type="number" min="0" step="any" placeholder="e.g. 4000"><div class="hint">Housing, transport and other contractual allowances.</div></div>
+<div><label for="days">Leave days</label><input id="days" type="number" min="0" step="any" placeholder="e.g. 15"></div>
+<div><label for="months">Months of service (entitlement helper)</label><input id="months" type="number" min="0" step="any" placeholder="e.g. 18"><div class="hint">Optional — shows your minimum statutory entitlement.</div></div>
+</div><div class="result" id="result" aria-live="polite"></div></section>
+<h2 class="s">How leave salary is calculated in the UAE</h2>
+<p>Article 29 of Federal Decree-Law No. 33 of 2021 gives private-sector employees at least <strong>30 days of annual leave on full pay for each year of service</strong>, and <strong>2 days per month</strong> when service is more than six months and less than one year. A month counts as 30 days (Article 67).</p>
+<p>Two different pay bases apply. Leave you <strong>take</strong> is paid at your <strong>full wage</strong> — basic salary plus contractual allowances. Unused leave <strong>encashed when employment ends</strong> is paid on <strong>basic salary only</strong> (Article 29(9); Executive Regulations, Cabinet Resolution No. 1 of 2022, Article 19).</p>
+<p><strong>Leave salary (taken) = (basic + allowances) ÷ 30 × days</strong><br><strong>Encashment (unused, on exit) = basic ÷ 30 × unused days</strong></p>
+<h3 class="s">Worked example</h3>
+<p>Basic salary AED 8,000 plus AED 4,000 allowances, 15 leave days. Taken as leave: 12,000 ÷ 30 × 15 = <strong>AED 6,000</strong>. Encashed unused on exit: 8,000 ÷ 30 × 15 = <strong>AED 4,000</strong>.</p>
+<h3 class="s">Minimum entitlement by service</h3>
+<table class="ref"><tr><th>Service</th><th>Minimum annual leave</th></tr>
+<tr><td>Up to 6 months</td><td>No statutory entitlement yet</td></tr>
+<tr><td>Over 6 months, under 1 year</td><td>2 days per month of service</td></tr>
+<tr><td>1 year or more</td><td>30 calendar days per year</td></tr>
+<tr><td>Final part-year on exit</td><td>Pro rata: 30 × days worked ÷ 365</td></tr></table>
+<p>Unused leave is part of your final settlement, due within 14 days of the contract ending. DIFC and ADGM have separate employment laws. Your contract may give more than the statutory minimum — check it.</p>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How is leave salary calculated in the UAE? <i>+</i></button><div class="faq-a"><p>Leave taken is paid at full wage (basic plus allowances) divided by 30, multiplied by the leave days. Unused leave encashed when employment ends is basic salary divided by 30, multiplied by unused days, under Article 29 of Federal Decree-Law No. 33 of 2021.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How many days of annual leave do I get in the UAE? <i>+</i></button><div class="faq-a"><p>At least 30 calendar days per year after one year of service, and 2 days per month when service is more than six months and less than one year.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Is unused leave paid on basic or total salary? <i>+</i></button><div class="faq-a"><p>On basic salary only when employment ends. Leave you actually take is paid at full wage including allowances.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">When is unused leave paid out? <i>+</i></button><div class="faq-a"><p>With your final settlement, within 14 days of the contract ending.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/uae-gratuity-calculator.html" class="rc"><div class="rt">UAE gratuity calculator</div><div class="rd">End of service benefits</div></a>
+<a href="/salary-calculator.html" class="rc"><div class="rt">Salary calculator</div><div class="rd">Monthly → daily & hourly rate</div></a>
+<a href="/vat-calculator.html" class="rc"><div class="rt">VAT calculator UAE</div><div class="rd">Add or remove 5% VAT</div></a>
+<a href="/budget-planner.html" class="rc"><div class="rt">Budget planner</div><div class="rd">Plan budget, download PDF</div></a>
+</div>
+<p class="note">Estimate based on Federal Decree-Law No. 33 of 2021, Article 29, and Cabinet Resolution No. 1 of 2022, Article 19. Contract terms and free-zone rules (DIFC/ADGM) can differ. General information, not legal advice.</p>
+</main>
+<script>
+(function(){var b=document.getElementById('basic'),a=document.getElementById('allow'),d=document.getElementById('days'),m=document.getElementById('months'),out=document.getElementById('result');
+function fmt(n){return 'AED '+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function calc(){var basic=parseFloat(b.value),allow=parseFloat(a.value)||0,days=parseFloat(d.value),months=parseFloat(m.value);
+if(!(basic>0)||!(days>=0)||d.value===''){out.className='result';out.innerHTML='';return;}
+var taken=(basic+allow)/30*days,encash=basic/30*days,ent='';
+if(months>0){var e=months<=6?0:(months<12?2*Math.floor(months):30);ent='<tr><td>Minimum statutory entitlement</td><td>'+e+' days/year</td></tr>';}
+out.className='result show';out.innerHTML='<div class="amt">'+fmt(encash)+'</div><p>Encashment value of '+days+' unused days on exit (basic only)</p><table><tr><td>Leave salary if days are taken (full wage)</td><td>'+fmt(taken)+'</td></tr><tr><td>Daily rate, full wage</td><td>'+fmt((basic+allow)/30)+'</td></tr><tr><td>Daily rate, basic only</td><td>'+fmt(basic/30)+'</td></tr>'+ent+'</table>';}
+[b,a,d,m].forEach(function(el){el.addEventListener('input',calc);});})();
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+</script>
+</body>
+</html>

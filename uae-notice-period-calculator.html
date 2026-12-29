@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Notice Period Calculator — Last Working Day | MyWorkKits</title>
+<meta name="description" content="Free UAE notice period calculator: enter your resignation date and contract notice (30–90 days under Article 43 of UAE Labour Law) to get your last working day and notice-period salary.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.svg">
+<meta name="theme-color" content="#2563ff">
+<link rel="canonical" href="https://www.myworkkits.com/uae-notice-period-calculator.html">
+<meta property="og:title" content="UAE Notice Period Calculator — Last Working Day | MyWorkKits">
+<meta property="og:description" content="Find your last working day and notice-period pay under UAE Labour Law Article 43 (30–90 days).">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.myworkkits.com/uae-notice-period-calculator.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the notice period in the UAE?", "acceptedAnswer": {"@type": "Answer", "text": "Between 30 and 90 days after probation, as stated in your contract, under Article 43 of Federal Decree-Law No. 33 of 2021. It must be the same for employer and employee unless a difference favours the employee."}}, {"@type": "Question", "name": "How is my last working day calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Count the notice days starting from the day you deliver written notice. For example, 30 days notice submitted on 1 March ends on 30 March. Confirm the exact date with HR in writing."}}, {"@type": "Question", "name": "Am I paid during the notice period?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 your contract continues and you receive your full wage (basic plus allowances) throughout the notice period."}}, {"@type": "Question", "name": "What if I leave without serving notice?", "acceptedAnswer": {"@type": "Answer", "text": "You would owe a notice period allowance equal to your full wage for the unserved days, unless your employer agrees to shorten or waive the notice."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4G7CH7PCCF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c0c0e;--ink3:#44444f;--ink4:#888896;--ink5:#c8c8d4;--w:#fff;--surf:#f4f3f0;--surf2:#eae9e5;--acc:#2563ff;--acc-l:#dbeafe;--acc-d:#1d4ed8;--green:#059669;--bdr:rgba(12,12,14,.08);--ff:'Bricolage Grotesque',sans-serif;--fb:'Instrument Sans',sans-serif}
+body{font-family:var(--fb);background:var(--surf);color:var(--ink);font-size:15px;line-height:1.7;min-height:100vh}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--bdr);height:58px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0}
+.logo{font-family:var(--ff);font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:7px}
+.lmark{width:27px;height:27px;background:var(--acc);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:800;font-family:var(--ff)}
+.nav-all{font-size:13px;color:var(--acc);text-decoration:none;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:0 5% 100px}
+.bc{font-size:12px;color:var(--ink4);padding:16px 0 0}.bc a{color:var(--acc);text-decoration:none}
+.ptag{display:inline-flex;background:var(--acc-l);color:var(--acc-d);border-radius:99px;padding:3px 12px;font-size:11px;font-weight:600;margin:14px 0 12px;letter-spacing:.04em;text-transform:uppercase}
+h1{font-family:var(--ff);font-size:clamp(26px,4vw,42px);font-weight:800;line-height:1.1;letter-spacing:-.025em;margin-bottom:10px}
+.intro{font-size:16px;color:var(--ink3);line-height:1.75;margin-bottom:14px}
+.kpills{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 24px}.kp{background:var(--surf2);border:1px solid var(--bdr);border-radius:6px;padding:3px 9px;font-size:11px;color:var(--ink4);font-weight:500}
+.calc-box{background:var(--w);border:1px solid var(--bdr);border-radius:16px;padding:26px;margin:0 0 20px}
+.calc-box h2{font-family:var(--ff);font-size:20px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input,select{width:100%;padding:11px 12px;border:1.5px solid var(--bdr);border-radius:9px;font:inherit;background:var(--w)}
+input:focus,select:focus{outline:2px solid var(--acc-l);border-color:var(--acc)}
+.hint{font-size:12px;color:var(--ink4);margin-top:4px}
+.result{margin-top:20px;background:var(--acc-l);border-radius:12px;padding:18px;display:none}
+.result.show{display:block}
+.result .amt{font-family:var(--ff);font-size:34px;font-weight:800;color:var(--acc-d)}
+.result table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.result td{padding:5px 0}.result td:last-child{text-align:right;font-weight:600}
+.warn{color:#b45309;font-weight:600}
+h2.s{font-family:var(--ff);font-size:24px;margin:30px 0 12px}
+h3.s{font-family:var(--ff);font-size:17px;margin:20px 0 8px}
+p{color:var(--ink3);margin-bottom:12px}
+table.ref{width:100%;border-collapse:collapse;background:var(--w);border:1px solid var(--bdr);border-radius:12px;overflow:hidden}
+table.ref th,table.ref td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--bdr);font-size:14px}
+.faq-sec{margin:28px 0}.faq-item{background:var(--w);border:1px solid var(--bdr);border-radius:10px;margin-bottom:8px}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:14px 16px;font:inherit;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.faq-a{display:none;padding:0 16px 14px}.faq-item.open .faq-a{display:block}
+.related{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.related{grid-template-columns:1fr}}
+.rc{background:var(--w);border:1px solid var(--bdr);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rt{font-weight:700}.rd{font-size:13px;color:var(--ink4)}
+.note{font-size:12px;color:var(--ink4);margin-top:24px}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="/"><span class="lmark">M</span>MyWorkKits</a><a class="nav-all" href="/">All tools</a></nav>
+<main class="page">
+<div class="bc"><a href="/">MyWorkKits</a> › UAE Notice Period Calculator</div>
+<span class="ptag">Work · UAE</span>
+<h1>UAE Notice Period Calculator — Last Working Day</h1>
+<p class="intro">Resigning in the UAE? Enter the date you hand in your written notice and the notice period in your contract to see your last working day and the salary due during notice. No sign-up, nothing is stored.</p>
+<div class="kpills"><span class="kp">notice period calculator uae</span><span class="kp">last working day calculator dubai</span><span class="kp">resignation notice uae labour law</span><span class="kp">30 days notice uae</span></div>
+<section class="calc-box"><h2>Notice period calculator</h2><div class="grid">
+<div><label for="start">Date you submit written notice</label><input id="start" type="date"></div>
+<div><label for="days">Notice period in contract (days)</label><input id="days" type="number" min="1" max="90" step="1" placeholder="e.g. 30"><div class="hint">UAE law: between 30 and 90 days after probation.</div></div>
+<div><label for="salary">Monthly full salary (AED, optional)</label><input id="salary" type="number" min="0" step="any" placeholder="e.g. 12000"><div class="hint">Basic + allowances — notice is paid at full wage.</div></div>
+</div><div class="result" id="result" aria-live="polite"></div></section>
+<h2 class="s">UAE notice period rules</h2>
+<p>Under Article 43 of Federal Decree-Law No. 33 of 2021, either party may end an employment contract for a legitimate reason with <strong>written notice of 30 to 90 days</strong>, as set in the contract. The notice period must be the same for both parties unless a difference favours the employee. Your contract continues — and you are paid your <strong>full wage</strong> — throughout the notice period.</p>
+<p>If either side skips the notice, that side pays a <strong>notice period allowance</strong>: the full wage for the notice period, or for the part not served. Notice can be shortened or waived by mutual agreement.</p>
+<h3 class="s">Worked example</h3>
+<p>You submit written resignation on 1 March with a 30-day notice period. Counting 1 March as day one, your last working day is <strong>30 March</strong>. On a full salary of AED 12,000, notice-period pay is 12,000 ÷ 30 × 30 = <strong>AED 12,000</strong>.</p>
+<table class="ref"><tr><th>Situation</th><th>Notice</th></tr>
+<tr><td>After probation (mainland & most free zones)</td><td>30–90 days, per contract (Article 43)</td></tr>
+<tr><td>Probation — employer terminates</td><td>At least 14 days (Article 9)</td></tr>
+<tr><td>Probation — employee joins another UAE employer</td><td>1 month (Article 9)</td></tr>
+<tr><td>Probation — employee leaves the UAE</td><td>14 days (Article 9)</td></tr></table>
+<p>Final settlement, including gratuity and unused leave, is due within 14 days of the contract ending. DIFC and ADGM have their own notice rules. Confirm your exact last day with HR in writing — counting conventions can differ by a day.</p>
+<div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What is the notice period in the UAE? <i>+</i></button><div class="faq-a"><p>Between 30 and 90 days after probation, as stated in your contract, under Article 43 of Federal Decree-Law No. 33 of 2021. It must be the same for employer and employee unless a difference favours the employee.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">How is my last working day calculated? <i>+</i></button><div class="faq-a"><p>Count the notice days starting from the day you deliver written notice. For example, 30 days notice submitted on 1 March ends on 30 March. Confirm the exact date with HR in writing.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">Am I paid during the notice period? <i>+</i></button><div class="faq-a"><p>Yes — your contract continues and you receive your full wage (basic plus allowances) throughout the notice period.</p></div></div>
+<div class="faq-item"><button class="faq-q" aria-expanded="false">What if I leave without serving notice? <i>+</i></button><div class="faq-a"><p>You would owe a notice period allowance equal to your full wage for the unserved days, unless your employer agrees to shorten or waive the notice.</p></div></div>
+</div>
+<h2 class="s">Related tools</h2>
+<div class="related">
+<a href="/uae-gratuity-calculator.html" class="rc"><div class="rt">UAE gratuity calculator</div><div class="rd">End of service benefits</div></a>
+<a href="/uae-leave-salary-calculator.html" class="rc"><div class="rt">UAE leave salary calculator</div><div class="rd">Annual leave & encashment</div></a>
+<a href="/salary-calculator.html" class="rc"><div class="rt">Salary calculator</div><div class="rd">Monthly → daily & hourly rate</div></a>
+<a href="/resume-builder.html" class="rc"><div class="rt">Resume builder</div><div class="rd">Modern templates + PDF</div></a>
+</div>
+<p class="note">Estimate based on Federal Decree-Law No. 33 of 2021, Articles 9 and 43. Contract terms and free-zone rules (DIFC/ADGM) can differ. General information, not legal advice.</p>
+</main>
+<script>
+(function(){var s=document.getElementById('start'),d=document.getElementById('days'),sal=document.getElementById('salary'),out=document.getElementById('result');
+function fmt(n){return 'AED '+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtDate(dt){return dt.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});}
+function calc(){if(!s.value||!(parseFloat(d.value)>0)){out.className='result';out.innerHTML='';return;}
+var days=Math.round(parseFloat(d.value)),start=new Date(s.value+'T00:00:00'),end=new Date(start);end.setDate(end.getDate()+days-1);
+var warn=(days<30||days>90)?'<p class="warn">Note: after probation, UAE law sets notice between 30 and 90 days (Article 43). Shorter periods apply in probation.</p>':'';
+var pay='';var salary=parseFloat(sal.value);if(salary>0){pay='<tr><td>Salary during notice (full wage)</td><td>'+fmt(salary/30*days)+'</td></tr><tr><td>Notice allowance if unserved</td><td>'+fmt(salary/30*days)+'</td></tr>';}
+out.className='result show';out.innerHTML='<div class="amt" style="font-size:26px">'+fmtDate(end)+'</div><p>Your last working day ('+days+' days notice from '+fmtDate(start)+')</p><table>'+pay+'</table>'+warn;}
+[s,d,sal].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});})();
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,open=item.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+</script>
+</body>
+</html>
