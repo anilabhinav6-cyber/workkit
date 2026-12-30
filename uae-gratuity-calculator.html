@@ -358,7 +358,25 @@ input[type=datetime-local]{flex:1;border:1.5px solid var(--bdr);border-radius:8p
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "UAE Gratuity Calculator — End of Service Benefits", "url": "https://www.myworkkits.com/uae-gratuity-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Abhinav Anil", "url": "https://www.myworkkits.com/author.html"}, "publisher": {"@type": "Organization", "name": "MyWorkKits", "url": "https://www.myworkkits.com/"}, "dateModified": "2026-12-30"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MyWorkKits","item":"https://www.myworkkits.com/"},{"@type":"ListItem","position":2,"name":"UAE Tools","item":"https://www.myworkkits.com/"},{"@type":"ListItem","position":3,"name":"UAE Gratuity Calculator — End of Service Benefits","item":"https://www.myworkkits.com/uae-gratuity-calculator.html"}]}</script>
 <style>/* Reserve space for future ads to prevent layout shift; no ad code yet */.ad-slot{min-height:250px}@media(max-width:640px){.ad-slot{min-height:100px}}</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How to calculate UAE gratuity", "step": [{"@type": "HowToStep", "position": 1, "name": "Enter basic salary", "text": "Enter your last monthly basic salary and total wage."}, {"@type": "HowToStep", "position": 2, "name": "Enter service dates", "text": "Add start date, last working day and unpaid leave days."}, {"@type": "HowToStep", "position": 3, "name": "Read the breakdown", "text": "See gratuity days, daily wage, cap and total."}]}</script></head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How to calculate UAE gratuity", "step": [{"@type": "HowToStep", "position": 1, "name": "Enter basic salary", "text": "Enter your last monthly basic salary and total wage."}, {"@type": "HowToStep", "position": 2, "name": "Enter service dates", "text": "Add start date, last working day and unpaid leave days."}, {"@type": "HowToStep", "position": 3, "name": "Read the breakdown", "text": "See gratuity days, daily wage, cap and total."}]}</script><style>/* Layout guard: prevent overlap/clipping/overflow (audit 2026-12-30) */
+html{scroll-padding-top:76px;overflow-x:clip}
+body{overflow-x:clip}
+img,video,iframe{max-width:100%}
+p,li,td,th,a,h1,h2,h3{overflow-wrap:break-word}
+.faq-a.open{max-height:900px}
+@media(max-width:640px){
+nav:not(.toc){padding:0 3%;gap:6px}
+.logo{font-size:17px;gap:5px}
+.nright{gap:5px}
+.loc-pill{padding:4px 8px}
+.nav-all,.back{font-size:12px;white-space:nowrap}
+.wk-lang select{padding:6px 22px 6px 9px;font-size:12px;max-width:92px}
+.rtbl{font-size:12px}
+.rtbl th,.rtbl td{padding:7px 8px}
+}
+</style>
+<style>@media(max-width:640px){footer{padding-bottom:120px}}</style>
+</head>
 <body>
 <div class="wk-bg"><div class="wk-blob wk-blob1"></div><div class="wk-blob wk-blob2"></div></div>
 <div class="curr-modal" id="currModal">
@@ -443,10 +461,10 @@ input[type=datetime-local]{flex:1;border:1.5px solid var(--bdr);border-radius:8p
 
 <h3 class="s">Gratuity by salary and service — matrix</h3>
 <p class="b">Estimated gratuity (AED) by last basic salary and completed years of service, before the two-year total-wage cap:</p>
-<table class="rtbl"><tr><th>Basic salary</th><th>1 year</th><th>3 years</th><th>5 years</th><th>7 years</th><th>10 years</th></tr>
+<div style="overflow-x:auto"><table class="rtbl"><tr><th>Basic salary</th><th>1 year</th><th>3 years</th><th>5 years</th><th>7 years</th><th>10 years</th></tr>
 <tr><td>AED 4,000</td><td>2,800</td><td>8,400</td><td>14,000</td><td>22,000</td><td>34,000</td></tr>
 <tr><td>AED 8,000</td><td>5,600</td><td>16,800</td><td>28,000</td><td>44,000</td><td>68,000</td></tr>
-<tr><td>AED 15,000</td><td>10,500</td><td>31,500</td><td>52,500</td><td>82,500</td><td>127,500</td></tr></table>
+<tr><td>AED 15,000</td><td>10,500</td><td>31,500</td><td>52,500</td><td>82,500</td><td>127,500</td></tr></table></div>
 <h3 class="s">Three real scenarios</h3>
 <p class="b"><strong>Resigning after 3.5 years, basic AED 8,000:</strong> 73.5 gratuity days × AED 266.67 = <strong>AED 19,600</strong>. Resignation does not reduce gratuity under the current law — the old one-third/two-thirds cuts were abolished in February 2022.</p>
 <p class="b"><strong>Seven years, basic AED 10,000, 20 unpaid days:</strong> service counted is about 6.95 years, giving roughly 163.4 gratuity days × AED 333.33 ≈ <strong>AED 54,452</strong>. Unpaid absence is excluded from service, which is why the calculator asks for it.</p>

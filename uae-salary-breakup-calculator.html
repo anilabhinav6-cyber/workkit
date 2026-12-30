@@ -359,6 +359,23 @@ input[type=datetime-local]{flex:1;border:1.5px solid var(--bdr);border-radius:8p
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"UAE Salary Breakup Calculator — Basic, HRA & Allowances","url":"https://www.myworkkits.com/uae-salary-breakup-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MyWorkKits","item":"https://www.myworkkits.com/"},{"@type":"ListItem","position":2,"name":"UAE Tools","item":"https://www.myworkkits.com/"},{"@type":"ListItem","position":3,"name":"UAE Salary Breakup Calculator — Basic, HRA & Allowances","item":"https://www.myworkkits.com/uae-salary-breakup-calculator.html"}]}</script>
 <style>/* Reserve space for future ads to prevent layout shift; no ad code yet */.ad-slot{min-height:250px}@media(max-width:640px){.ad-slot{min-height:100px}}</style>
+<style>/* Layout guard: prevent overlap/clipping/overflow (audit 2026-12-30) */
+html{scroll-padding-top:76px;overflow-x:clip}
+body{overflow-x:clip}
+img,video,iframe{max-width:100%}
+p,li,td,th,a,h1,h2,h3{overflow-wrap:break-word}
+.faq-a.open{max-height:900px}
+@media(max-width:640px){
+nav:not(.toc){padding:0 3%;gap:6px}
+.logo{font-size:17px;gap:5px}
+.nright{gap:5px}
+.loc-pill{padding:4px 8px}
+.nav-all,.back{font-size:12px;white-space:nowrap}
+.wk-lang select{padding:6px 22px 6px 9px;font-size:12px;max-width:92px}
+.rtbl{font-size:12px}
+.rtbl th,.rtbl td{padding:7px 8px}
+}
+</style>
 </head>
 <body>
 <div class="wk-bg"><div class="wk-blob wk-blob1"></div><div class="wk-blob wk-blob2"></div></div>
@@ -420,11 +437,11 @@ input[type=datetime-local]{flex:1;border:1.5px solid var(--bdr);border-radius:8p
 <h3 class="s">Worked example</h3>
 <p class="b">Gross salary AED 15,000 split 60/25/10/5: basic <strong>AED 9,000</strong>, housing AED 3,750, transport AED 1,500, other allowances AED 750. Daily basic wage = 9,000 ÷ 30 = AED 300, so gratuity accrues at 21 × 300 = <strong>AED 6,300 per year</strong> for the first five years. If basic were only 40% (AED 6,000), the same job would accrue just AED 4,200 a year — AED 10,500 less over five years for identical monthly pay.</p>
 <h3 class="s">Quick reference — gratuity accrual per year on AED 15,000 gross</h3>
-<table class="rtbl"><tr><th>Basic %</th><th>Monthly basic</th><th>Gratuity per year (years 1–5)</th><th>Gratuity per year (after year 5)</th></tr>
+<div style="overflow-x:auto"><table class="rtbl"><tr><th>Basic %</th><th>Monthly basic</th><th>Gratuity per year (years 1–5)</th><th>Gratuity per year (after year 5)</th></tr>
 <tr><td>40%</td><td>AED 6,000</td><td>AED 4,200</td><td>AED 6,000</td></tr>
 <tr><td>50%</td><td>AED 7,500</td><td>AED 5,250</td><td>AED 7,500</td></tr>
 <tr><td>60%</td><td>AED 9,000</td><td>AED 6,300</td><td>AED 9,000</td></tr>
-<tr><td>70%</td><td>AED 10,500</td><td>AED 7,350</td><td>AED 10,500</td></tr></table>
+<tr><td>70%</td><td>AED 10,500</td><td>AED 7,350</td><td>AED 10,500</td></tr></table></div>
 <p class="b">Before signing an offer, always ask for the basic figure in writing — it is the number in your MOHRE-registered contract that counts, not the total in the offer letter.</p>
 <div class="faq-sec"><h2 class="s">Frequently asked questions</h2>
 <div class="faq-item"><button class="faq-q" aria-expanded="false">What is a normal basic salary percentage in the UAE? <i>+</i></button><div class="faq-a"><p>There is no legal minimum on the mainland. Most contracts set basic at 50–60% of gross salary, with the rest as housing, transport and other allowances. In the DIFC, the basic wage used for end-of-service pay cannot be less than 50% of total pay.</p></div></div>

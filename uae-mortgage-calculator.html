@@ -359,6 +359,23 @@ input[type=datetime-local]{flex:1;border:1.5px solid var(--bdr);border-radius:8p
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"UAE Mortgage Calculator — EMI, LTV & DLD Fees","url":"https://www.myworkkits.com/uae-mortgage-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MyWorkKits","item":"https://www.myworkkits.com/"},{"@type":"ListItem","position":2,"name":"UAE Tools","item":"https://www.myworkkits.com/"},{"@type":"ListItem","position":3,"name":"UAE Mortgage Calculator — EMI, LTV & DLD Fees","item":"https://www.myworkkits.com/uae-mortgage-calculator.html"}]}</script>
 <style>/* Reserve space for future ads to prevent layout shift; no ad code yet */.ad-slot{min-height:250px}@media(max-width:640px){.ad-slot{min-height:100px}}</style>
+<style>/* Layout guard: prevent overlap/clipping/overflow (audit 2026-12-30) */
+html{scroll-padding-top:76px;overflow-x:clip}
+body{overflow-x:clip}
+img,video,iframe{max-width:100%}
+p,li,td,th,a,h1,h2,h3{overflow-wrap:break-word}
+.faq-a.open{max-height:900px}
+@media(max-width:640px){
+nav:not(.toc){padding:0 3%;gap:6px}
+.logo{font-size:17px;gap:5px}
+.nright{gap:5px}
+.loc-pill{padding:4px 8px}
+.nav-all,.back{font-size:12px;white-space:nowrap}
+.wk-lang select{padding:6px 22px 6px 9px;font-size:12px;max-width:92px}
+.rtbl{font-size:12px}
+.rtbl th,.rtbl td{padding:7px 8px}
+}
+</style>
 </head>
 <body>
 <div class="wk-bg"><div class="wk-blob wk-blob1"></div><div class="wk-blob wk-blob2"></div></div>
@@ -416,9 +433,9 @@ input[type=datetime-local]{flex:1;border:1.5px solid var(--bdr);border-radius:8p
 </section>
 <h2 class="s">UAE mortgage LTV limits (Central Bank)</h2>
 <p class="b">The Central Bank caps how much of a property's value a bank may lend. For a <strong>first home</strong>, an expatriate can borrow up to <strong>80%</strong> if the property is AED 5 million or less, and <strong>70%</strong> above AED 5 million; UAE nationals get 85% and 75%. Second and investment properties are capped lower (60% expat, 65% national), and off-plan purchases lower still. All monthly debt repayments together must stay within <strong>50% of income</strong>, the loan cannot exceed 7× annual income for expatriates (8× for nationals), and the maximum term is <strong>25 years</strong>.</p>
-<table class="rtbl"><tr><th>Buyer</th><th>First home ≤ AED 5m</th><th>First home &gt; AED 5m</th><th>Second / investment</th></tr>
+<div style="overflow-x:auto"><table class="rtbl"><tr><th>Buyer</th><th>First home ≤ AED 5m</th><th>First home &gt; AED 5m</th><th>Second / investment</th></tr>
 <tr><td>Expatriate</td><td>80% LTV (20% down)</td><td>70% LTV (30% down)</td><td>60% LTV</td></tr>
-<tr><td>UAE national</td><td>85% LTV (15% down)</td><td>75% LTV (25% down)</td><td>65% LTV</td></tr></table>
+<tr><td>UAE national</td><td>85% LTV (15% down)</td><td>75% LTV (25% down)</td><td>65% LTV</td></tr></table></div>
 <h3 class="s">Dubai buying fees (paid on top of the deposit)</h3>
 <p class="b">Budget for the <strong>DLD transfer fee of 4%</strong> of the price (officially split 2% buyer / 2% seller, but in practice the buyer usually pays the full 4%) plus AED 580 admin, <strong>mortgage registration of 0.25%</strong> of the loan plus about AED 290, and a registration trustee fee of AED 4,200 including VAT (AED 2,100 below AED 500,000). Agency commission on resale (often 2% + VAT) and bank valuation/processing fees are extra and not included here. Other emirates set their own property fees.</p>
 <h3 class="s">Worked example</h3>
