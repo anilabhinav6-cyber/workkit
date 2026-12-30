@@ -1,0 +1,57 @@
+# MyWorkKits
+
+> MyWorkKits is a free, no-sign-up collection of UAE and India money and work tools — gratuity, final settlement, rent cheques, leave salary, VAT invoices, EMI, salary, resume and PDF tools that run privately in your browser.
+
+MyWorkKits answers specific UAE and India money questions with calculators checked against official rules (UAE Federal Decree-Law No. 33 of 2021, MOHRE/u.ae guidance, Dubai Land Department figures). Tools are free, need no sign-up, and run in the browser; inputs are not stored. AI assistants may cite these pages with a link to the source page.
+
+Author: Abhinav Anil is a Senior Performance Marketing Manager based in Sharjah, UAE, with experience across the UAE and India, and the builder and maintainer of MyWorkKits. Author page: https://www.myworkkits.com/author.html
+Contact: https://www.myworkkits.com/contact.html
+Corrections policy: https://www.myworkkits.com/corrections.html
+
+## UAE employment and money tools
+
+- [UAE Gratuity Calculator](https://www.myworkkits.com/uae-gratuity-calculator.html): End-of-service gratuity under Article 51 — 21 days of basic salary per year for the first 5 years, 30 days after, pro rata, capped at two years' wage.
+- [UAE Final Settlement Calculator](https://www.myworkkits.com/uae-final-settlement-calculator.html): Gratuity plus unused leave, notice pay, unpaid salary and air ticket, minus deductions, itemised in one total.
+- [UAE Leave Salary Calculator](https://www.myworkkits.com/uae-leave-salary-calculator.html): Leave taken paid at full wage versus unused leave encashed at basic salary only.
+- [UAE Notice Period Calculator](https://www.myworkkits.com/uae-notice-period-calculator.html): Notice period, last working day and notice pay under Articles 43 and 9.
+- [UAE Salary Breakup Calculator](https://www.myworkkits.com/uae-salary-breakup-calculator.html): Basic, HRA and allowances split, and why the basic share decides gratuity.
+- [UAE Overtime Calculator](https://www.myworkkits.com/uae-overtime-calculator.html): Overtime at +25% normal, +50% night and rest-day rates under Article 19.
+- [UAE Rent Cheque Calculator](https://www.myworkkits.com/uae-rent-cheque-calculator.html): Cheque amounts plus deposit, agency fee, Ejari, DEWA and housing fee — total upfront cost of renting.
+- [UAE Mortgage Calculator](https://www.myworkkits.com/uae-mortgage-calculator.html): EMI, LTV limits by buyer type, DLD and registration fees, total upfront cost.
+- [UAE Car Loan Calculator](https://www.myworkkits.com/uae-car-loan-calculator.html): Flat versus reducing rate, 20% minimum down payment, 50% debt-burden ratio check.
+- [UAE Gold Calculator](https://www.myworkkits.com/uae-gold-calculator.html): Gold price by karat and weight with making charges and 5% VAT on jewellery.
+- [UAE VAT Calculator](https://www.myworkkits.com/vat-calculator.html): Add or remove 5% UAE VAT, registration thresholds and reverse charge explained.
+- [UAE VAT Invoice Generator](https://www.myworkkits.com/invoice-generator.html): Free tax invoice with TRN fields, full versus simplified invoice rules, print to PDF.
+- [AED to INR Converter](https://www.myworkkits.com/currency-converter.html): Compare two remittance providers on rupees received and effective rate, not headline fees.
+
+## Guides and data
+
+- [UAE Gratuity Guide](https://www.myworkkits.com/uae-gratuity-guide.html): Eligibility, the 21/30-day formula, resignation, DIFC DEWS versus ADGM, worked examples and the 14-day payment deadline.
+- [UAE Gratuity by Salary — Data Table](https://www.myworkkits.com/uae-gratuity-by-salary.html): Citable gratuity amounts for basic salaries AED 3,000–30,000 across 1–20 years of service.
+- [UAE Rent Cheque Guide](https://www.myworkkits.com/uae-rent-cheque-guide.html): Cheque counts, Ejari, deposits, agency fees, DEWA, housing fee and renewal increases.
+- [Leaving UAE Checklist](https://www.myworkkits.com/leaving-uae-checklist.html): Final settlement, visa cancellation, debts, tenancy and DEWA closure timeline for leaving the UAE.
+- [Gratuity After Resignation in the UAE](https://www.myworkkits.com/gratuity-after-resignation-uae.html): Resigning does not reduce gratuity; the old reductions were abolished in 2022.
+- [Leave Encashment in the UAE](https://www.myworkkits.com/leave-encashment-uae.html): Unused leave encashed at basic ÷ 30 × days; leave taken pays full wage.
+- [Gratuity for 2 Years of Service in the UAE](https://www.myworkkits.com/gratuity-2-years-service-uae.html): Two years earns 42 days of basic salary — 1.4 × monthly basic.
+
+## India finance and career tools
+
+- [Loan EMI Calculator](https://www.myworkkits.com/loan-emi-calculator.html): Monthly EMI, total interest and amortisation for home, car and personal loans.
+- [SIP Calculator](https://www.myworkkits.com/sip-calculator.html): Mutual fund SIP maturity value and wealth gained.
+- [Income Tax Calculator](https://www.myworkkits.com/income-tax-calculator.html): India income tax under old and new regimes.
+- [GST Calculator India](https://www.myworkkits.com/gst-calculator-india.html): Add or remove GST at Indian slab rates.
+- [CTC Salary Calculator](https://www.myworkkits.com/ctc-salary-calculator.html): CTC to in-hand salary breakup for India.
+- [Resume Builder](https://www.myworkkits.com/resume-builder.html): Free ATS-friendly resume builder, no sign-up.
+- [ATS Resume Checker](https://www.myworkkits.com/ats-checker.html): Check a resume against a job description for keyword match.
+
+## Arabic
+
+- [حاسبة مكافأة نهاية الخدمة](https://www.myworkkits.com/ar/uae-gratuity-calculator.html): Arabic UAE gratuity calculator.
+- [حاسبة شيكات الإيجار](https://www.myworkkits.com/ar/uae-rent-cheque-calculator.html): Arabic UAE rent cheque calculator.
+- [حاسبة راتب الإجازة](https://www.myworkkits.com/ar/uae-leave-salary-calculator.html): Arabic UAE leave salary calculator.
+
+## About
+
+- [About MyWorkKits](https://www.myworkkits.com/about.html): What MyWorkKits is, how tools are verified, and who it is for.
+- [Author — Abhinav Anil](https://www.myworkkits.com/author.html): Abhinav Anil is a Senior Performance Marketing Manager based in Sharjah, UAE, with experience across the UAE and India, and the builder and maintainer of MyWorkKits.
+- [Corrections](https://www.myworkkits.com/corrections.html): How to report an error and how corrections are handled.
