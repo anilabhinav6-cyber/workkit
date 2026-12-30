@@ -273,7 +273,7 @@ select option{background:#1a2035}
 .t-slate .rn{font-size:1.25rem;font-weight:700;color:#fff;text-align:center;line-height:1.25;margin-bottom:3px}
 .t-slate .rt{font-size:.75rem;text-align:center;font-weight:400;margin-bottom:16px;opacity:.7}
 .t-slate .sdiv{height:1px;background:rgba(255,255,255,.1);margin:0 0 14px}
-.t-slate .ssh{font-size:.62rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:8px}
+.t-slate .ssh{font-size:.62rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:8px}
 .t-slate .ssb{margin-bottom:16px}
 .t-slate .rc-item{display:flex;align-items:flex-start;gap:6px;font-size:.73rem;color:rgba(255,255,255,.75);margin-bottom:6px;line-height:1.35}
 .t-slate .sk-item{font-size:.74rem;color:rgba(255,255,255,.8);padding:4px 0;border-bottom:1px solid rgba(255,255,255,.07)}
@@ -385,6 +385,7 @@ select option{background:#1a2035}
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4G7CH7PCCF');</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MyWorkKits","item":"https://www.myworkkits.com/"},{"@type":"ListItem","position":2,"name":"Career Tools","item":"https://www.myworkkits.com/"},{"@type":"ListItem","position":3,"name":"Create a resume thatgets you hired","item":"https://www.myworkkits.com/resume-builder.html"}]}</script>
 <style>.related{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:900px;margin:16px auto;padding:0 16px}@media(max-width:560px){.related{grid-template-columns:1fr}}.related .rc{display:block;padding:14px;border:1px solid rgba(128,128,128,.35);border-radius:12px;text-decoration:none;color:inherit}.related .rt{font-weight:700}.related .rd{opacity:.75;font-size:.9em}h2.s{text-align:center}</style>
+<style>/* Reserve space for future ads to prevent layout shift; no ad code yet */.ad-slot{min-height:250px}@media(max-width:640px){.ad-slot{min-height:100px}}</style>
 </head>
 <body>
 <nav class="nav">
@@ -438,18 +439,18 @@ select option{background:#1a2035}
     <div class="escroll">
       <div class="epane on" id="ep-basics">
         <div class="tip-box">💡 Preview updates live as you type.</div>
-        <div class="fg"><label>Full Name</label><input id="f-name" placeholder="e.g. Sarah Al-Farsi" oninput="go()"></div>
-        <div class="fg"><label>Job Title</label><input id="f-title" placeholder="e.g. Senior Product Manager" oninput="go()"></div>
+        <div class="fg"><label for="f-name">Full Name</label><input id="f-name" placeholder="e.g. Sarah Al-Farsi" oninput="go()"></div>
+        <div class="fg"><label for="f-title">Job Title</label><input id="f-title" placeholder="e.g. Senior Product Manager" oninput="go()"></div>
         <div class="fr">
-          <div class="fg"><label>Email</label><input id="f-email" placeholder="you@email.com" oninput="go()"></div>
-          <div class="fg"><label>Phone</label><input id="f-phone" placeholder="+971 50 000 0000" oninput="go()"></div>
+          <div class="fg"><label for="f-email">Email</label><input id="f-email" placeholder="you@email.com" oninput="go()"></div>
+          <div class="fg"><label for="f-phone">Phone</label><input id="f-phone" placeholder="+971 50 000 0000" oninput="go()"></div>
         </div>
         <div class="fr">
-          <div class="fg"><label>Location</label><input id="f-loc" placeholder="Dubai, UAE" oninput="go()"></div>
-          <div class="fg"><label>LinkedIn</label><input id="f-li" placeholder="linkedin.com/in/you" oninput="go()"></div>
+          <div class="fg"><label for="f-loc">Location</label><input id="f-loc" placeholder="Dubai, UAE" oninput="go()"></div>
+          <div class="fg"><label for="f-li">LinkedIn</label><input id="f-li" placeholder="linkedin.com/in/you" oninput="go()"></div>
         </div>
-        <div class="fg"><label>Website (optional)</label><input id="f-web" placeholder="yoursite.com" oninput="go()"></div>
-        <div class="fg"><label>Professional Summary</label><textarea id="f-sum" rows="5" placeholder="3-4 sentences about your background, strengths, and goals. Tailor it to your target role." oninput="go()"></textarea></div>
+        <div class="fg"><label for="f-web">Website (optional)</label><input id="f-web" placeholder="yoursite.com" oninput="go()"></div>
+        <div class="fg"><label for="f-sum">Professional Summary</label><textarea id="f-sum" rows="5" placeholder="3-4 sentences about your background, strengths, and goals. Tailor it to your target role." oninput="go()"></textarea></div>
       </div>
       <div class="epane" id="ep-photo">
         <div class="tip-box">📷 Professional headshot recommended. Square images work best.</div>
@@ -460,16 +461,16 @@ select option{background:#1a2035}
             <div class="ph-lbl"><strong>Click to upload photo</strong><br>JPG or PNG, max 5MB</div>
           </div>
           <div id="ph-rm" style="display:none"><span class="rm-ph" onclick="rmPhoto(event)">✕ Remove photo</span></div>
-          <input type="file" id="pf" accept="image/*" onchange="handlePhoto(event)" style="display:none">
+          <input type="file" id="pf" aria-label="Upload photo" accept="image/*" onchange="handlePhoto(event)" style="display:none">
         </div>
-        <div class="fg"><label>Photo Shape</label>
+        <div class="fg"><label for="ph-shape">Photo Shape</label>
           <select id="ph-shape" onchange="go()">
             <option value="circle">Circle</option>
             <option value="rounded">Rounded square</option>
             <option value="square">Square</option>
           </select>
         </div>
-        <div style="font-size:.75rem;color:var(--text3);line-height:1.6;padding:10px 12px;background:var(--card);border:1px solid var(--border);border-radius:9px">
+        <div style="font-size:.8125rem;color:var(--text3);line-height:1.6;padding:10px 12px;background:var(--card);border:1px solid var(--border);border-radius:9px">
           💡 <strong style="color:var(--text2)">UAE/GCC tip:</strong> Including a photo is standard and expected on resumes in UAE, Saudi Arabia, and most GCC markets. Use a clean background and professional attire.
         </div>
       </div>
@@ -483,9 +484,9 @@ select option{background:#1a2035}
       </div>
       <div class="epane" id="ep-skills">
         <div class="sec-hd"><span class="sec-tt">Skills</span></div>
-        <div class="sk-row"><input id="sk-i" placeholder="Type skill, press Enter" onkeydown="if(event.key==='Enter')addSk()"><button class="add-btn" onclick="addSk()">+ Add</button></div>
+        <div class="sk-row"><input id="sk-i" aria-label="Add a skill" placeholder="Type skill, press Enter" onkeydown="if(event.key==='Enter')addSk()"><button class="add-btn" onclick="addSk()">+ Add</button></div>
         <div class="sk-wrap" id="sk-d"></div>
-        <p style="font-size:.71rem;color:var(--text3);font-weight:600;margin:10px 0 6px">Quick-add:</p>
+        <p style="font-size:.8125rem;color:var(--text3);font-weight:600;margin:10px 0 6px">Quick-add:</p>
         <div class="q-sk-wrap">
           <span class="q-sk" onclick="addSkQ('Microsoft Office')">MS Office</span>
           <span class="q-sk" onclick="addSkQ('Project Management')">Project Mgmt</span>
@@ -532,7 +533,7 @@ select option{background:#1a2035}
         <button class="z-btn" onclick="zoom(+8)">+</button>
       </div>
     </div>
-    <div class="prev-scroll"><div id="resume-doc" class="t-nova"></div></div>
+    <div class="prev-scroll"><div id="resume-doc" class="t-nova" role="region" aria-label="Resume preview"></div><p id="preview-status" aria-live="polite" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"></p></div>
   </div>
 </div>
 
@@ -619,11 +620,11 @@ function renderExp(){
   c.innerHTML=!S.exp.length?'<p style="font-size:.79rem;color:var(--text3);text-align:center;padding:16px 0">No experience yet — click "+ Add Role"</p>':
   S.exp.map((e,i)=>`<div class="rep">
     <div class="rep-hd"><span class="rep-lb">Experience #${i+1}</span><button class="del" onclick="delExp(${e.id})">✕</button></div>
-    <div class="fr"><div class="fg"><label>Job Title</label><input value="${esc(e.role)}" placeholder="Product Manager" oninput="uExp(${e.id},'role',this.value)"></div>
-    <div class="fg"><label>Company</label><input value="${esc(e.co)}" placeholder="Company Name" oninput="uExp(${e.id},'co',this.value)"></div></div>
-    <div class="fr"><div class="fg"><label>Start</label><input value="${esc(e.s)}" placeholder="Jan 2022" oninput="uExp(${e.id},'s',this.value)"></div>
-    <div class="fg"><label>End</label><input value="${esc(e.e)}" placeholder="Present" oninput="uExp(${e.id},'e',this.value)"></div></div>
-    <div class="fg"><label>Description (use • for bullets)</label><textarea placeholder="• Increased revenue by 30%&#10;• Led team of 8&#10;• Delivered $2M project" oninput="uExp(${e.id},'desc',this.value)">${esc(e.desc)}</textarea></div>
+    <div class="fr"><div class="fg"><label for="exp-${e.id}-role">Job Title</label><input id="exp-${e.id}-role" value="${esc(e.role)}" placeholder="Product Manager" oninput="uExp(${e.id},'role',this.value)"></div>
+    <div class="fg"><label for="exp-${e.id}-co">Company</label><input id="exp-${e.id}-co" value="${esc(e.co)}" placeholder="Company Name" oninput="uExp(${e.id},'co',this.value)"></div></div>
+    <div class="fr"><div class="fg"><label for="exp-${e.id}-s">Start</label><input id="exp-${e.id}-s" value="${esc(e.s)}" placeholder="Jan 2022" oninput="uExp(${e.id},'s',this.value)"></div>
+    <div class="fg"><label for="exp-${e.id}-e">End</label><input id="exp-${e.id}-e" value="${esc(e.e)}" placeholder="Present" oninput="uExp(${e.id},'e',this.value)"></div></div>
+    <div class="fg"><label for="exp-${e.id}-desc">Description (use • for bullets)</label><textarea id="exp-${e.id}-desc" placeholder="• Increased revenue by 30%&#10;• Led team of 8&#10;• Delivered $2M project" oninput="uExp(${e.id},'desc',this.value)">${esc(e.desc)}</textarea></div>
   </div>`).join('');
 }
 
@@ -635,10 +636,10 @@ function renderEdu(){
   c.innerHTML=!S.edu.length?'<p style="font-size:.79rem;color:var(--text3);text-align:center;padding:16px 0">No education yet — click "+ Add"</p>':
   S.edu.map((e,i)=>`<div class="rep">
     <div class="rep-hd"><span class="rep-lb">Education #${i+1}</span><button class="del" onclick="delEdu(${e.id})">✕</button></div>
-    <div class="fr"><div class="fg"><label>Degree</label><input value="${esc(e.deg)}" placeholder="B.Sc. Computer Science" oninput="uEdu(${e.id},'deg',this.value)"></div>
-    <div class="fg"><label>Institution</label><input value="${esc(e.sch)}" placeholder="University" oninput="uEdu(${e.id},'sch',this.value)"></div></div>
-    <div class="fr"><div class="fg"><label>Year</label><input value="${esc(e.yr)}" placeholder="2020" oninput="uEdu(${e.id},'yr',this.value)"></div>
-    <div class="fg"><label>Grade/GPA</label><input value="${esc(e.gr)}" placeholder="3.8 GPA" oninput="uEdu(${e.id},'gr',this.value)"></div></div>
+    <div class="fr"><div class="fg"><label for="edu-${e.id}-deg">Degree</label><input id="edu-${e.id}-deg" value="${esc(e.deg)}" placeholder="B.Sc. Computer Science" oninput="uEdu(${e.id},'deg',this.value)"></div>
+    <div class="fg"><label for="edu-${e.id}-sch">Institution</label><input id="edu-${e.id}-sch" value="${esc(e.sch)}" placeholder="University" oninput="uEdu(${e.id},'sch',this.value)"></div></div>
+    <div class="fr"><div class="fg"><label for="edu-${e.id}-yr">Year</label><input id="edu-${e.id}-yr" value="${esc(e.yr)}" placeholder="2020" oninput="uEdu(${e.id},'yr',this.value)"></div>
+    <div class="fg"><label for="edu-${e.id}-gr">Grade/GPA</label><input id="edu-${e.id}-gr" value="${esc(e.gr)}" placeholder="3.8 GPA" oninput="uEdu(${e.id},'gr',this.value)"></div></div>
   </div>`).join('');
 }
 
@@ -674,7 +675,7 @@ function go(){
   const doc=document.getElementById('resume-doc');
   doc.className='t-'+S.tpl;
   const b={name:g('f-name'),title:g('f-title'),email:g('f-email'),phone:g('f-phone'),loc:g('f-loc'),li:g('f-li'),web:g('f-web'),sum:g('f-sum')};
-  doc.innerHTML=buildDoc(b,S.col);
+  doc.innerHTML=buildDoc(b,S.col);var ps=document.getElementById('preview-status');if(ps&&(!window._psT||Date.now()-window._psT>2000)){window._psT=Date.now();ps.textContent='Resume preview updated.';}
   updateAts();
 }
 
@@ -731,9 +732,9 @@ function tSlate(b,c){
     `<div class="rh-ph-ph" style="border-radius:${shape}">👤</div>`;
   const expH=!S.exp.length?'<p class="r-empty">No experience added</p>':
     S.exp.map(e=>`<div class="ei"><div class="erole" style="color:${c}">${esc(e.role)||'Job Title'}</div><div class="eco">${esc(e.co)}</div><div class="edt">${esc(e.s)}${e.s&&e.e?' – ':''}${esc(e.e)}</div>${e.desc?`<div class="edesc">${dH(e.desc)}</div>`:''}</div>`).join('');
-  const eduH=!S.edu.length?'<p class="r-empty" style="color:rgba(255,255,255,.4)">No education</p>':
+  const eduH=!S.edu.length?'<p class="r-empty" style="color:rgba(255,255,255,.6)">No education</p>':
     S.edu.map(e=>`<div class="edu-i"><div class="edu-deg">${esc(e.deg)||'Degree'}</div><div class="edu-sch">${esc(e.sch)}</div><div class="edu-yr">${esc(e.yr)}</div></div>`).join('');
-  const skH=!S.skills.length?'<p class="r-empty" style="color:rgba(255,255,255,.4)">No skills</p>':
+  const skH=!S.skills.length?'<p class="r-empty" style="color:rgba(255,255,255,.6)">No skills</p>':
     S.skills.map(s=>`<div class="sk-item">${esc(s)}</div>`).join('');
   const cpSide=[b.email&&`<div class="rc-item">✉ ${esc(b.email)}</div>`,b.phone&&`<div class="rc-item">📞 ${esc(b.phone)}</div>`,b.loc&&`<div class="rc-item">📍 ${esc(b.loc)}</div>`,b.li&&`<div class="rc-item">🔗 ${esc(b.li)}</div>`].filter(Boolean).join('');
   return`<div class="rh">
@@ -811,9 +812,9 @@ function tSpark(b,c){
     `<div class="rh-ph-ph" style="border-radius:${shape}">👤</div>`;
   const expH=!S.exp.length?'<p class="r-empty">No experience added</p>':
     S.exp.map(e=>`<div class="ei"><div class="erole">${esc(e.role)||'Job Title'}</div><div class="eco">${esc(e.co)}</div><div class="edt">${esc(e.s)}${e.s&&e.e?' – ':''}${esc(e.e)}</div>${e.desc?`<div class="edesc">${dH(e.desc)}</div>`:''}</div>`).join('');
-  const skH=!S.skills.length?'<p style="font-size:.76rem;color:rgba(255,255,255,.4);font-style:italic">No skills</p>':
+  const skH=!S.skills.length?'<p style="font-size:.76rem;color:rgba(255,255,255,.6);font-style:italic">No skills</p>':
     S.skills.map(s=>`<span class="sk-pill">${esc(s)}</span>`).join('');
-  const eduH=!S.edu.length?'<p style="font-size:.76rem;color:rgba(255,255,255,.4);font-style:italic">No education</p>':
+  const eduH=!S.edu.length?'<p style="font-size:.76rem;color:rgba(255,255,255,.6);font-style:italic">No education</p>':
     S.edu.map(e=>`<div class="edu-i"><div class="edu-deg">${esc(e.deg)||'Degree'}</div><div class="edu-sch">${esc(e.sch)}</div><div class="edu-yr">${esc(e.yr)}</div></div>`).join('');
   return`<div class="rh">
     <div class="rh-m">
@@ -886,6 +887,6 @@ rGal('all');renderExp();renderEdu();renderSk();updateAts();zoom(0);
 <a href="/ctc-salary-calculator.html" class="rc"><div class="rt">CTC to in-hand salary calculator</div><div class="rd">Finance &amp; India Tax</div></a>
 <a href="/uae-salary-breakup-calculator.html" class="rc"><div class="rt">UAE salary breakup calculator</div><div class="rd">Basic, HRA &amp; allowances</div></a>
 </div>
-<div class="flegal-bar" style="text-align:center;padding:18px 12px;font-size:12px;opacity:.75"><span class="flegal"><a href="/about.html" style="color:inherit">About</a> · <a href="/contact.html" style="color:inherit">Contact</a> · <a href="/privacy-policy.html" style="color:inherit">Privacy</a> · <a href="/terms.html" style="color:inherit">Terms</a> · <a href="/cookie-policy.html" style="color:inherit">Cookies</a> · <a href="/disclaimer.html" style="color:inherit">Disclaimer</a></span></div>
+<div class="flegal-bar" style="text-align:center;padding:18px 12px;font-size:13px;opacity:.75"><span class="flegal"><a href="/about.html" style="color:inherit">About</a> · <a href="/contact.html" style="color:inherit">Contact</a> · <a href="/privacy-policy.html" style="color:inherit">Privacy</a> · <a href="/terms.html" style="color:inherit">Terms</a> · <a href="/cookie-policy.html" style="color:inherit">Cookies</a> · <a href="/disclaimer.html" style="color:inherit">Disclaimer</a></span></div>
 </body>
 </html>
