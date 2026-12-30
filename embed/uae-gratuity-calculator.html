@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Gratuity Calculator — MyWorkKits Widget</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.myworkkits.com/uae-gratuity-calculator.html">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#0d0d18;color:#f2f2f8;padding:14px}
+.card{max-width:560px;margin:0 auto;background:linear-gradient(160deg,rgba(99,102,241,.18),rgba(168,85,247,.10));border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px;backdrop-filter:blur(8px)}
+h1{font-size:19px;margin:0 0 4px}.sub{font-size:12.5px;color:#b9b9cc;margin:0 0 14px;line-height:1.45}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:430px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:12px;font-weight:600;color:#cfcfe0;margin-bottom:5px}
+input,select{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);color:#fff;font-size:14px;color-scheme:dark}
+input:focus,select:focus{outline:2px solid #818cf8;outline-offset:1px}
+.result{display:none;margin-top:14px;background:rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px}
+.result.show{display:block}.amt{font-size:27px;font-weight:800;color:#a5b4fc}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:8px}td{padding:5px 0;border-top:1px solid rgba(255,255,255,.09)}td:last-child{text-align:right;font-weight:600}
+p{font-size:12.5px;color:#cfcfe0;line-height:1.5}.warn{color:#fbbf24}
+.attr{max-width:560px;margin:10px auto 0;text-align:center;font-size:12px;color:#9a9ab2}
+.attr a{color:#a5b4fc;font-weight:700;text-decoration:none}.attr a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>UAE Gratuity Calculator</h1>
+<p class="sub">21 days of basic salary per year for the first 5 years, 30 days after — Federal Decree-Law No. 33 of 2021, Article 51.</p>
+<div class="grid">
+<div><label for="basic">Last monthly basic salary (AED)</label><input id="basic" type="number" min="0" step="any" value="8000"></div>
+<div><label for="totalwage">Total monthly wage (AED, optional)</label><input id="totalwage" type="number" min="0" step="any" placeholder="Basic + allowances"></div>
+<div><label for="start">Start date</label><input id="start" type="date" value="2021-01-01"></div>
+<div><label for="end">Last working day</label><input id="end" type="date" value="2024-06-30"></div>
+<div><label for="unpaid">Unpaid leave days (excluded)</label><input id="unpaid" type="number" min="0" step="1" value="0"></div>
+</div>
+<div class="result" id="result" aria-live="polite"></div>
+</div>
+<p class="attr"><a href="https://www.myworkkits.com/uae-gratuity-calculator.html" target="_top" rel="noopener">UAE Gratuity Calculator by MyWorkKits</a> · Free, no sign-up</p>
+<script>function fmt(n){return 'AED '+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}var $=function(id){return document.getElementById(id);};
+var basic=$('basic'),totalwage=$('totalwage'),unpaid=$('unpaid'),start=$('start'),end=$('end'),out=$('result');
+function calc(){
+ var b=parseFloat(basic.value),tw=parseFloat(totalwage.value),up=Math.max(parseFloat(unpaid.value)||0,0);
+ if(!(b>0)||!start.value||!end.value){out.className='result';out.innerHTML='';return;}
+ var ms=Date.parse(end.value)-Date.parse(start.value);
+ if(!(ms>=0)){out.className='result show';out.innerHTML='<p class="warn">Last working day must be on or after the start date.</p>';return;}
+ var serviceDays=Math.max(Math.round(ms/86400000)+1-up,0),service=serviceDays/365;
+ if(service<1){out.className='result show';out.innerHTML='<div class="amt">AED 0.00</div><p class="warn">Less than one year of continuous service ('+serviceDays+' days counted) — no gratuity is due under Article 51.</p>';return;}
+ var daily=b/30,first=Math.min(service,5),after=Math.max(service-5,0);
+ var gdays=21*first+30*after,raw=daily*gdays,cap=24*(tw>0?tw:b),total=Math.min(raw,cap);
+ out.className='result show';
+ out.innerHTML='<div class="amt">'+fmt(total)+'</div><table>'+
+ '<tr><td>Service counted</td><td>'+serviceDays.toLocaleString('en-US')+' days ('+service.toFixed(2)+' years)</td></tr>'+
+ '<tr><td>Daily basic wage (basic \u00f7 30)</td><td>'+fmt(daily)+'</td></tr>'+
+ '<tr><td>First 5 years: 21 \u00d7 '+first.toFixed(2)+' years</td><td>'+fmt(daily*21*first)+'</td></tr>'+
+ (after>0?'<tr><td>After 5 years: 30 \u00d7 '+after.toFixed(2)+' years</td><td>'+fmt(daily*30*after)+'</td></tr>':'')+
+ '<tr><td>Two-year cap (24 \u00d7 '+(tw>0?'total wage':'basic — estimate')+')</td><td>'+fmt(cap)+(raw>cap?' (applied)':'')+'</td></tr></table>'+
+ '<p>Estimate under Federal Decree-Law No. 33 of 2021, Article 51. Not legal advice.</p>';
+}
+[basic,totalwage,unpaid,start,end].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc);});calc();
+</script>
+</body>
+</html>
